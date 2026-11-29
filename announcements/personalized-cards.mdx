@@ -48,7 +48,60 @@ This is the most common request. Open the name block, tap **Copy to page**, pick
 
 ### Two lines of text
 
-Each block is one line (*"One line per block. Add another block for a second line."*). For "Shri & Smt Hemendra Shah" with "& Family" underneath, use two blocks one above the other.
+There are two different cases:
+
+- **A fixed second line that every guest gets**, such as "& Family" under the name: use two blocks, one above the other. The Text tab says *"One line per block. Add another block for a second line."* because each block holds one line of text you type.
+- **Only the long names should go onto a second line**, such as "Shri Harpreet Singh ji & Smt Kavita Kaur ji Malhotra": keep one block and choose **Up to 2 lines** under **Long names** (below). Short names stay on one line, and long ones break onto a second line on their own.
+
+## Long names
+
+Some guest names are much longer than others. "Smt Aditi ji" fits anywhere, but "Shri Harpreet Singh ji & Smt Kavita Kaur ji Malhotra" can be three times as wide. Every block has a **Long names** section in its **Style** tab, so you decide what happens to the long ones on *your* card. Short names never change.
+
+What the right choice is depends on your card. If there's empty space under the name, two lines usually look best. If the name sits on one printed line with artwork right below it, keep one line and let long names shrink.
+
+### What every card does automatically
+
+- **Text never runs off the page.** However long the name, Weddingkart keeps it inside the card with a small margin from the edge. A name placed near the right edge has less room than one in the middle, and Weddingkart works that out for you.
+- **Long names shrink to fit.** If a name is wider than the space it has, the letters get smaller until it fits.
+
+### The controls
+
+Open a block, go to the **Style** tab and scroll to **Long names**.
+
+| Control | What it does |
+|---|---|
+| **Text area width · 85%** | How wide the name is allowed to be, as a share of the card's width. 85% is the default. Make it narrower to keep names inside a frame, a box or the space between two pictures. Make it wider to give long names more room before they shrink. While you edit, a thin dashed box on the card shows the area. The box is only a guide and is never printed. |
+| **One line (shrink to fit)** | The default. Every name stays on one line. Long names get smaller to fit the text area. |
+| **Up to 2 lines** | A name too long for one line breaks onto a second line instead of shrinking. Short names stay on one line. If a name is too long even for two lines, both lines shrink a little. |
+| **Second line goes** · **Below** / **Centred** / **Above** | Only shown with **Up to 2 lines**. **Below**: the first line stays where you placed the block and the second line goes underneath. **Centred**: the two lines sit evenly around where you placed the block. **Above**: the second line goes up, which suits a name sitting just above the bottom of the card. |
+| **Line spacing · 1.2×** | Only shown with **Up to 2 lines**. The gap between the two lines. 1.2× is the default; move it up or down until line 2 sits where you want, for example on the second printed line of a "To: ______" card. |
+| **Alignment** · **Left** / **Centre** / **Right** | Where the text lines up. Use **Left** when the name follows a printed label: *"Left lines the name up after a printed label such as "To:"."* Place the block just after the label and the name starts there for every guest. Long names then grow to the right only. |
+
+Weddingkart splits the name at a natural place. It breaks before "&" or "and" where it can, so "Shri Harpreet Singh ji" and "& Smt Kavita Kaur ji Malhotra" stay together, and it never leaves a title such as "Smt" or "Shri" alone at the end of a line.
+
+### Check the longest name before you send
+
+1. Turn on **See it with a real guest** above the card.
+2. Tap **Longest name**. The preview switches to the guest whose text is the longest on your guest list (it shows *Showing: [their name]*).
+3. If it looks cramped, widen the **Text area width**, choose **Up to 2 lines**, or move the block to where there's more room.
+
+If your editor has a **Test name** box instead, tap **Preview longest name** under it. That fills in the longest name from your guest list.
+
+The **Before sending** section also warns you about long names:
+
+- *"71 names will print on two lines"*: how many guests' names will break onto a second line.
+- *"Some names print at size 61. Widen the text area or allow 2 lines."*: some names have shrunk to much smaller than the size you chose.
+- *"3 names don't fit — widen the text area, allow 2 lines or move the name"*: these names are still too wide even at the smallest size. Fix this before you send.
+
+### Example setups
+
+| Your card | Try |
+|---|---|
+| Name centred on a plain area with space below | **Up to 2 lines**, **Below**, width 85% |
+| Name inside a frame or box | Narrow the **Text area width** to the inside of the frame, **Up to 2 lines**, **Centred** |
+| "To: ______" with two printed lines | **Alignment Left**, place the block right after "To:", **Up to 2 lines**, **Below**, set **Line spacing** so line 2 lands on the second printed line, narrow the width to end where the printed line ends |
+| Name on one line with artwork right under it | **One line (shrink to fit)**, width as wide as the space allows |
+| Name near the bottom of the card | **Up to 2 lines**, **Above** |
 
 ## Using a detail other than the name
 
@@ -71,6 +124,7 @@ The **Before sending** section checks every guest on the card and shows, for exa
   - *Name uses a script the card fonts can't print*
   - *Card too large to personalize*
 - **Text that shrinks a lot** — long names shrink automatically to fit (*"Long text shrinks to fit"*); if a guest's text becomes very small you'll see which block and page, with a button to preview that guest.
+- **Long names** — how many names print on two lines, and whether some names print much smaller than the size you chose. See [Long names](#long-names).
 - **Details that don't exist**, for example after a column was deleted: *"Block 2 uses a field that doesn't exist. Fix it before saving."* You can't save until this is fixed.
 
 A detail whose fallback in **Attribute Management** is blank prints nothing on the card for guests without a value (see [Guest attributes](/guests/adding-guests#guest-attributes)). Use **Preview as guest** to see any guest's card, and **Worst cases** (*"Show the guests most likely to look wrong"*) to jump straight to the longest name, a guest missing a detail, and a guest who got the backup.
@@ -95,7 +149,9 @@ Names in English (Latin script), **Gujarati** and **Devanagari** (Hindi, Marathi
 |---|---|
 | Text blocks per card | 10 (*"Up to 10 text blocks"*) |
 | Characters per block | 200 |
-| Lines per block | 1 (stack blocks for more lines) |
+| Lines per block | 1, or up to 2 for long names with **Up to 2 lines** (stack blocks for a fixed extra line) |
+| Line spacing | 0.8× to 3× (default 1.2×) |
+| Text area width | 30% to 100% of the card width (default 85%; text always keeps a small margin from the page edge) |
 | File types | PDF, static images |
 
 ## When two people edit the same card
@@ -125,7 +181,25 @@ If you're on an older version of the app and the card has more than one text blo
     If you chose **Exclude them**, guests who couldn't be personalized were left out. The **Before sending** list shows who and why. Fix their details or choose **Send them the plain card** instead.
   </Accordion>
   <Accordion title="Can a block have two lines?">
-    No — each block is a single line. Add a second block directly underneath.
+    Yes, for long names. In the block's **Style** tab, under **Long names**, choose **Up to 2 lines**. Names too long for one line break onto a second line; short names stay on one line. For a fixed second line that every guest gets (such as "& Family"), add a second block directly underneath.
+  </Accordion>
+  <Accordion title="Long names go off the edge of my card. How do I fix it?">
+    Text no longer runs off the page: every card keeps names inside the page with a small margin. To make long names look better, open the block's **Style** tab and, under **Long names**, choose **Up to 2 lines** or change the **Text area width**. Then turn on **See it with a real guest** and tap **Longest name** to check.
+  </Accordion>
+  <Accordion title="Why is one guest's name smaller than the others?">
+    Their name is longer than the text area, so it shrank to fit on one line. Choose **Up to 2 lines** to break it onto a second line instead, or widen the **Text area width**.
+  </Accordion>
+  <Accordion title='My card has two printed lines after "To:". Can the name follow them?'>
+    Yes. Set **Alignment** to **Left**, place the block just after "To:", choose **Up to 2 lines** with **Below**, and move **Line spacing** until the second line sits on the second printed line. Narrow the **Text area width** so the first line ends where the printed line ends. Check with **Longest name**.
+  </Accordion>
+  <Accordion title="Will changing Long names change how short names look?">
+    No. Short names that already fit print exactly the same. Only names that are too wide for the text area are affected.
+  </Accordion>
+  <Accordion title="What is the dashed box on the card?">
+    It shows the text area: the space a name can use, from **Text area width** and, with **Up to 2 lines**, the height of both lines. It only appears in the editor and is never printed on the card.
+  </Accordion>
+  <Accordion title="I don't see Long names in the editor.">
+    Update the Weddingkart app, or use the web app. Older app versions don't show these controls. A card set up with **Left** or **Right** alignment may also preview centred on an older app, so edit such cards on the latest app or the web.
   </Accordion>
   <Accordion title="Can I use Hindi names?">
     Yes. Devanagari names (Hindi, Marathi) and Gujarati names print correctly.
