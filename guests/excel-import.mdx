@@ -69,7 +69,13 @@ For this file, Weddingkart suggests groups such as `brideside=yes` and `groomsid
   <Step title="Review groups">
     On **Review Groups**, Weddingkart shows the groups it found. Use **Select all**, **Suggested**, or **Clear all**, or tick groups one by one. You don't need to import every group — only select the ones you'll use for sending announcements. Groups are optional: tap **Continue without groups** to import guests ungrouped.
 
-    If you started the import from inside a group, you can also add every imported guest to that group by ticking **Add all guests to - (group name)**.
+    To put everyone in the file into one group, use **Add everyone in this file to a group** at the top. Type a new group's name, or start typing and pick one of your groups (each shows how many guests it has). A new name creates the group when you import. If you started the import from inside a group, that group is already filled in; clear it if you don't want it. When the file's name says who is in it (for example `Bride side.xlsx`), Weddingkart offers it as a suggestion you can tap.
+
+    Everyone the file imports joins that group, including guests who were already in your wedding and are only being updated. Nobody already in the group is taken out. If you pick a column-style group such as `meal=veg`, the usual one-value-per-column rule applies: the file's guests leave any other `meal=` group. Built-in names (**All guests**, **Uncategorized**, **Team**, **Testers**) can't be used.
+
+    <Warning>
+      Joining a group also invites people to that group's events. If you pick an existing group that's invited to events, the step says so, for example: "sangeet" is invited to Sangeet. All 212 guests in this file will be invited too.
+    </Warning>
   </Step>
   <Step title="Choose per-guest info">
     On **Per-guest info**, pick which columns to import as guest attributes so you can use them in messages. Every column Weddingkart found is ticked to start with — untick any you don't need. If there's nothing to pick you'll see "We didn't find per-guest info in your sheet", with suggestions for columns you could add.
@@ -77,7 +83,7 @@ For this file, Weddingkart suggests groups such as `brideside=yes` and `groomsid
   <Step title="Confirm the import">
     Tap **Import Guests**. Guests are added, groups are created for every group you selected, and the chosen per-guest info is saved.
 
-    You'll see **Import Successful!** and an **Import Summary**: how many guests were added or updated (for example, "240 of 250 guests added or updated"), how many rows were skipped ("10 skipped — no valid phone or duplicate rows"), how many groups were created, how many attributes were added, and how many warnings were sent to you on WhatsApp.
+    You'll see **Import Successful!** and an **Import Summary**: how many guests were added or updated (for example, "240 of 250 guests added or updated"), how many rows were skipped ("10 skipped — no valid phone or duplicate rows"), how many guests were added to the group you chose for the whole file (for example, "212 guests added to sangeet"), how many groups were created, how many attributes were added, and how many warnings were sent to you on WhatsApp.
   </Step>
 </Steps>
 
@@ -164,6 +170,9 @@ Weddingkart's free **Guest Excel Cleaner** tool at [weddingkart.co/tools/guest-e
   </Accordion>
   <Accordion title="Can I import the same file again after fixing it?">
     Yes. Guests are matched by phone number, so existing guests are updated rather than duplicated, and new numbers are added. Guests you removed from the file aren't deleted from Weddingkart.
+  </Accordion>
+  <Accordion title="Can I put my whole list into one group while importing?">
+    Yes. On **Review Groups**, type a name in **Add everyone in this file to a group**, or pick an existing group. Every guest the file imports joins it, new and existing guests alike. Nobody is taken out of the group, so importing a second file into the same group adds to it.
   </Accordion>
   <Accordion title="I don't want a group for every column. Do I have to import them?">
     No. On **Review Groups**, untick anything you don't need, tap **Clear all**, or tap **Continue without groups**.
