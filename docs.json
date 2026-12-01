@@ -34,6 +34,7 @@
               "guests/overview",
               "guests/adding-guests",
               "guests/excel-import",
+              "guests/build-from-contacts",
               "guests/international-guests",
               "guests/guest-groups",
               "guests/families",
