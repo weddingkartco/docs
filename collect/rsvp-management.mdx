@@ -13,7 +13,7 @@ When you send an RSVP request, each guest receives a WhatsApp message with inter
 - **Attending - 2 People** (and so on, up to 9 people)
 - **Not Attending**
 
-The guest taps once. Weddingkart records the response and headcount immediately. An automated reply goes back to the guest — no action needed from you. You can customise it (see [Customise the automatic replies](#customise-the-automatic-replies)).
+The guest taps once. Weddingkart records the response and headcount immediately. If the announcement's automatic replies are on, a reply goes back to the guest. A new RSVP announcement starts with its replies **off**, so turn them on before you send (see [Customise the automatic replies](#customise-the-automatic-replies)).
 
 Some ready-made RSVP templates use a shorter pair of buttons instead — **Attending** and **Unable to Attend**. With those, **Attending** is recorded as 1 person.
 
@@ -48,6 +48,7 @@ Good to know:
 - **No re-approval.** What a button means is stored only in Weddingkart — Meta never sees it — so setting up or changing buttons doesn't send the template back to Meta for review. You can change it any time.
 - **You'll be reminded before sending.** If you pick a template whose buttons aren't set up, Weddingkart asks **Set up these buttons first?** before it goes out. Choose **Set up now**, or **Send anyway** to send it as it is.
 - **Guests who answered early still count.** If guests tapped a button before you set it up, their answers are recorded as RSVPs the moment you save. They don't get an automatic reply for those earlier taps, because they answered before the buttons were set up.
+- **Announcements made before the setup.** Once a button is set up as an RSVP answer, announcements already using that template become RSVP announcements. One you haven't sent yet starts with its automatic replies off, like any new RSVP announcement; one already sent keeps sending what it did before.
 - **Stop buttons stay stop buttons.** A button that reads like an opt-out — **STOP**, **Unsubscribe**, **Opt out** — can only be set to **Opt out (stop messages)**, so a guest asking not to be messaged is always honoured.
 - **Templates you create in Weddingkart** ask what each button does while you're creating them, so they're ready to use straight away.
 
@@ -266,7 +267,7 @@ The **Replies** screen (*For* your announcement's name) has **Accept**, **Declin
 
 Details worth knowing:
 
-- **A new RSVP announcement starts from your last one.** Its replies (the switches, the pictures and the words) are copied from your newest RSVP announcement of the same kind: an announcement about one event copies from the last event announcement, and a whole-wedding one from the last whole-wedding one. Words that mention the other event (its name, date, time or venue) are not copied, so a Haldi invite never thanks guests for the Mehendi. Your first RSVP announcement starts from Weddingkart's standard replies.
+- **A new RSVP announcement starts with its replies off.** Every reply (Accept, Decline and Maybe) is off until you turn it on, and the **Replies** row says **Replies off** in red. A guest who taps a button is still recorded, but gets no reply. Tap **Turn on** to send Weddingkart's standard Yes and No replies, or open **Replies** to write your own first. Nothing is copied from your other announcements or from the wedding: each RSVP announcement has its own replies. This is the same however the announcement is made: from a template, by Ask Weddingkart, or as a copy.
 - **Older announcements** keep sending the replies they always sent. Change them on each announcement.
 - **Maybe replies.** The **Maybe** tab works like the other two; its switch is **Reply when a guest taps Maybe**. It only matters for templates with a button set up as **RSVP: Maybe** (see [Use your own RSVP templates](#use-your-own-rsvp-templates)) and for guests who tell the WhatsApp Bot they're not sure yet.
 - **Turning a reply off.** Switch off **Send an automated reply** and that side sends nothing ("When off, guests get no reply to their RSVP."). If you keep the reply on but turn off both **Include a text message** and **Include an image**, you'll see **Both text and image are off, so no reply will be sent.**
@@ -342,7 +343,7 @@ The guest's answers for **other events are not touched** by the tap. The tap sho
 
 ### Replies for one announcement
 
-Guests get an automatic reply after they tap. Under the **RSVP for** row, tap **Replies** to set this announcement's replies, as described in [Customise the automatic replies](#customise-the-automatic-replies). A side you leave empty (or reset) uses the default for that side.
+Guests get an automatic reply after they tap once the replies are on (a new announcement starts with them off). Under the **RSVP for** row, tap **Replies** to set this announcement's replies, as described in [Customise the automatic replies](#customise-the-automatic-replies). A side you leave empty (or reset) uses the default for that side.
 
 **With an event picked, the default replies name the event.** Until you write your own words, an accepting guest gets a thank-you that mentions the event and its date, for example "Thank you! We've noted your RSVP for the *Mehendi* on Sun 2 May, 7:00 PM. See you there!" (for an event with a time but no date: "…for the *Mehendi* at 7:00 PM…"; for more than one person: "We've noted 3 guests for the *Mehendi*…"). A declining guest gets a short "Sorry you'll miss the *Mehendi*. We hope to see you at the other functions." A maybe guest gets "No worries, we've noted you as a maybe for the *Mehendi*…". These are the default replies for an announcement tied to an event.
 
@@ -353,7 +354,7 @@ An announcement that is not tied to an event has its own replies too. It still s
 ### After you send
 
 - **The event is locked.** Once the announcement has been sent (or while it is being sent or already queued), **RSVP for** shows a lock, and the screen says *Locked after sending. To ask about another event, duplicate this announcement.* Every guest's message must ask about the same event, so it cannot change. If you try anyway the app says *This announcement has been sent. To ask about another event, duplicate it.*
-- **To ask about another event, duplicate the announcement.** The copy has not been sent, so you can pick a different event. It keeps the replies of the original (switches, pictures and words). A copy sent to another wedding takes that wedding's reply switches and pictures, and keeps the words. (If the original's event has since been deleted, the copy starts without an event.)
+- **To ask about another event, duplicate the announcement.** The copy has not been sent, so you can pick a different event. It keeps the original's reply words and pictures, but its replies start off: turn them on before you send it. (When Ask Weddingkart makes a resend for guests who haven't replied, the copy keeps the original's replies exactly, switches included, since it's the same invite going to more guests.) A copy sent to another wedding also starts with its replies off, with the standard pictures, and keeps the words. (If the original's event has since been deleted, the copy starts without an event.)
 - **The replies stay editable** after sending. New words apply to taps from then on; replies already sent aren't changed.
 - **If you delete the announcement** after sending it, guests who tap its buttons later are still saved for the event.
 - **If you delete the event after sending**, the **RSVP for** row shows **Event deleted** (*Button taps on this announcement are no longer saved.*). Taps on it are **not saved** and the guest gets no automatic reply, but the tap still arrives in your [Two-Way Chat](/collect/two-way-chat) inbox. If you delete an event before sending, the announcement is simply treated as a whole-wedding RSVP.
@@ -431,7 +432,7 @@ An event announcement asks about one event, so the best reminder audience is the
     **Yes** counts guests (contacts on your list), not people. A family that tapped **Attending - 4 People** counts once. Sync to Google Sheets and check **Total Guests Attending (with plus ones)** on the **Summary** tab for the full headcount.
   </Accordion>
   <Accordion title="Can a guest change their answer?">
-    Yes. They tap a different button on the same RSVP message and the latest tap replaces the earlier one. They get the matching automatic reply again, and the change shows in **Activity**.
+    Yes. They tap a different button on the same RSVP message and the latest tap replaces the earlier one. If that announcement's replies are on, they get the matching automatic reply again. The change shows in **Activity**.
   </Accordion>
   <Accordion title="A guest replied 'yes' as a text message. Why are they still Pending?">
     Typed replies aren't read as button taps. Update the guest's RSVP yourself from their page, or ask them to tap a button on the RSVP message. If the WhatsApp Bot is on for your wedding, it can record typed answers for you.
@@ -450,6 +451,9 @@ An event announcement asks about one event, so the best reminder audience is the
   </Accordion>
   <Accordion title="A guest tapped my button before I set it up. Is their answer lost?">
     No. When you save the button setup, earlier taps on that template are recorded as RSVPs. Those guests don't get an automatic reply for the earlier tap.
+  </Accordion>
+  <Accordion title="Why didn't my guest get a reply after tapping Attending?">
+    Most often because that announcement's replies are off. A new RSVP announcement starts with its replies off, and the **Replies** row under its preview then says **Replies off**. Tap **Turn on** there (or open **Replies** and switch on **Send an automated reply** on each tab). The guest's answer was recorded either way; turning replies on doesn't resend for earlier taps, so only taps from then on get a reply. Replies also don't go out while **Pause all automatic replies** is on in the wedding's Settings, or once the wedding is no longer live.
   </Accordion>
   <Accordion title="Can I stop the reply for declines but keep it for acceptances?">
     Yes. Accept and decline replies are set separately. Open the RSVP announcement, tap **Replies**, go to the **Decline** tab, and switch off **Send an automated reply**. Do it on each RSVP announcement you want it for, or tell Ask Weddingkart to switch it off on all of them.
