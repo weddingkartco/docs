@@ -124,6 +124,40 @@ The same **Export Guest Data** screen has a **Google Drive** section. Tap **Sync
 
 When files are in Drive, tap **Open Google Drive Folder** to see them, or **Re-sync** to copy any new files. If you tap sync while one is already running, you see **"Export already in progress"**.
 
+### Folders by group
+
+Below Travel Tickets and ID Cards, **Folders by group** makes separate Drive folders for some of your guests: for example one folder per hotel, so each hotel gets only its own guests' ID cards, or one for the bride's side and one for the groom's.
+
+<Steps>
+  <Step title="Create the folder">
+    Tap **New folder**. Give it a name (for example "Taj Mumbai"), choose what goes in under **Put in this folder** (**ID cards**, **Travel tickets**, or both), and pick one or more **Groups**. The sheet shows how many guests are in any of the groups you picked. Tap **Create folder**.
+  </Step>
+  <Step title="Sync it">
+    Tap **Sync to Google Drive** on the folder's card. You see **Syncing… 12 of 40 files** (for example) while it runs, and you can leave the page. When it's done, the card shows how many ID cards and travel tickets are in Drive and when it last synced.
+  </Step>
+  <Step title="Share the link">
+    Tap **Open in Drive**, or use **⋮** > **Copy folder link**. Anyone with the link can view the folder, so send it to the hotel or travel desk that needs those files.
+  </Step>
+</Steps>
+
+Which files go into a folder:
+
+- **ID cards** go in when the guest who sent them is in one of the folder's groups.
+- **Travel tickets** go in when the guest who sent the ticket, or any passenger on it, is in one of the folder's groups.
+
+Each folder has its own **Sync now** button, and it only changes when you tap it. Editing guests, groups or the folder itself reaches Google Drive the next time you sync. A sync makes the Drive folder match the app:
+
+- New and changed files are added.
+- Files that no longer belong (the guest left the group, or the file was removed in the app) are moved to the Drive trash.
+- If you untick **ID cards** or **Travel tickets** in **⋮** > **Edit folder**, that type's files are removed from the folder on the next sync.
+- Files you added to the folder yourself in Google Drive are left alone.
+
+If some guests who sent ID cards aren't in any of your folders, the section says so. Their files are still in the main Drive folder above.
+
+**⋮** > **Delete folder** removes the folder from the app only. The folder and its files stay in Google Drive.
+
+You can make up to 20 folders per wedding. Admins and Members can create, edit and delete folders. View Only team members who can export ID cards can sync folders and open their links, but can't create, change or delete them.
+
 ## Sharing the sheet
 
 The sheet link is already set so that **anyone who has the link can open it and add comments**. You don't need to change any sharing settings — just send the link to your catering or logistics team.
@@ -177,6 +211,9 @@ Re-sync the sheet right before sharing with your catering or logistics team to m
   </Accordion>
   <Accordion title="What's the difference between the Google Sheet and Google Drive sync?">
     The Google Sheet holds the data — names, RSVPs, and the details read from tickets and ID cards. Google Drive sync copies the original files (PDFs and images) guests sent.
+  </Accordion>
+  <Accordion title="Can I send each hotel only its own guests' ID cards?">
+    Yes. Put each hotel's guests in a group, then make one folder per hotel under **Folders by group**, pick that hotel's group and **ID cards**, and tap **Sync to Google Drive**. Share each folder's link with its hotel. See [Folders by group](#folders-by-group).
   </Accordion>
   <Accordion title="Can changes in the sheet flow back into Weddingkart?">
     No. The sheet is one-way, from Weddingkart to Google Sheets. To change guest data, edit it in the app and sync again.
