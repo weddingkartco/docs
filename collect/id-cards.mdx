@@ -79,7 +79,7 @@ Guests are never told that their ID is wrong, blurry, or missing a side. Any pro
 - **Pending** is the number of guests who got an ID request announcement but haven't sent any ID yet.
 - **Bad** lists IDs that may need a second look: the document type wasn't recognised, the ID number is missing, an Aadhaar number doesn't have all 12 digits, or the name looks cut short (only one word was read). If nothing is flagged you'll see "No bad ID cards" and "All received ID cards look valid."
 - In the ID list, the ID number is masked so only the last 4 characters show. If the name on the card is different from the guest who sent it, you'll see "Sent by" with the sender's name.
-- In **View All**, filter by **Front**, **Back**, **Front + Back**, or **Combined by AI**. Search needs at least 2 characters.
+- In **View All**, filter by **Front**, **Back**, **Front + Back**, or **Combined by AI**. Once someone on your team has combined a card by hand, a **Combined by your team** filter appears too. Search needs at least 2 characters.
 
 The Google Sheet's **ID Cards** tab has one row per ID with: WhatsApp sender name, phone numbers, document link, file ID, ID card type, name as per ID card, ID card number, address as per ID card, gender, expiry date, upload time, and the guest's groups.
 
@@ -104,12 +104,24 @@ How pairing works:
 
 If two photos were combined by mistake (say, one guest's front with a relative's back), split them again:
 
-1. Open the card from **ID Cards** or from the guest's page.
-2. Tap **Split front and back**, then **Split**.
+1. In **ID Cards**, find the card.
+2. Tap **Split** under the card, then **Split** to confirm.
 
-Or tap the purple **Combined by AI** tag on the card and choose **Split front and back**.
+You can also open the card and tap **Split front and back**.
 
-The front and back go back to your list as two separate photos, and any copies hidden behind the combined card come back too. They are not combined again automatically. Only cards made from two separate photos can be split; a single photo that shows both sides cannot.
+The front and back go back to your list as two separate photos, and any copies hidden behind the combined card come back too. We don't combine them again automatically. Tap **Undo** right after a split to put them back together. Only cards made from two separate photos can be split; a single photo that shows both sides cannot.
+
+### Combine a front and a back yourself
+
+On a card that is only a front or only a back:
+
+1. Tap **Combine with back** (or **Combine with front**).
+2. Pick the other photo. Photos from the same sender come first.
+3. Check the two side by side, then tap **Combine**.
+
+If the name or ID number on the two sides differs, you're told before they're combined. This works for Aadhaar cards, driving licences and Voter IDs.
+
+A card someone combined by hand shows **Combined by** with their name and the date. Use the **Combined by your team** filter to see all of them.
 
 ### Upload an ID on a guest's behalf
 
