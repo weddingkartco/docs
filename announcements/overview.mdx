@@ -137,9 +137,26 @@ Tap a status with a count to see those guests. The report refreshes by itself fo
 
 In the web app, a **Why messages failed** card appears in the report whenever messages failed (it reads **Why messages failed · N reasons** when there is more than one). Each reason shows how many guests it affected, what happened, and **What to do**. Tap **Know more about this error** to open the details: why it happens, what WhatsApp told us, Meta's own description and the error code. **Copy details for support** copies them so you can paste them to the team, and **Talk to the Weddingkart team** opens a WhatsApp message to us with the announcement's name filled in. **Read Meta's guide to WhatsApp errors** opens Meta's list of error codes.
 
-For failed messages, the detailed report shows a reason such as **Not on WhatsApp** (the number has no WhatsApp account), **Re-engagement required**, **Media upload failed** or **Service unavailable**. On the **Failed** filter, **Copy names & numbers** copies that list so you can follow up another way. **Retry failed media sends** (shown when anything failed) tries again for guests whose message failed because of a media problem; other failures are skipped. If a guest who was *Not on WhatsApp* later becomes reachable, a banner says *"N guests are now reachable on WhatsApp."* with a **Resend** button.
+For failed messages, the detailed report shows a reason such as **Not on WhatsApp**, **Hasn't accepted WhatsApp's terms**, **Re-engagement required**, **Media upload failed** or **Service unavailable**. **Retry failed media sends** (shown when anything failed) tries again for guests whose message failed because of a media problem; other failures are skipped. If a guest who was *Not on WhatsApp* later becomes reachable, a banner says *"N guests are now reachable on WhatsApp."* with a **Resend** button.
 
-In the web app at [app.weddingkart.co](https://app.weddingkart.co), the **Failed** filter also tells you who actually needs chasing. A line at the top reads, for example, *"54 still need follow-up · 85 already got it · 72 landlines"*. Guests who still need follow-up are listed first, under **Need follow-up**. Guests with a failed message who still received the announcement, on a later try or on another of their numbers, are grouped last under a collapsed *"N already got it"* heading; tap it to see them. Each one shows *"Got it on another try"* or the other number it reached. Landline numbers are tagged **Landline**, since a landline usually can't receive WhatsApp. Tap **Check** on a guest to open their number in WhatsApp, or tap **Copy list** and paste it into any WhatsApp chat. Numbers that are on WhatsApp become tappable. The copied list puts guests not reached yet first, then the guests who already got it.
+WhatsApp often says only that a message couldn't be delivered. Weddingkart then checks whether the number is on WhatsApp, which takes a few minutes and shows as **Checking this number** meanwhile:
+
+| Reason | What it means | What to do |
+|---|---|---|
+| **Not on WhatsApp** | We checked the number and found no WhatsApp on it. A wrong digit or a landline is the usual cause. | Call the guest, or correct the number and resend |
+| **Hasn't accepted WhatsApp's terms** | The number is on WhatsApp, but the message wasn't delivered. Unaccepted terms is the most likely reason; WhatsApp doesn't say. | Ask them to accept the terms and send any message to the number the announcement came from, then resend |
+
+If a number couldn't be checked, the report reads **Couldn't reach this number on WhatsApp**.
+
+In the web app at [app.weddingkart.co](https://app.weddingkart.co), the **Failed** filter groups guests by what you need to do, for example **Not on WhatsApp · 12** or **Haven't accepted WhatsApp's terms · 30**. Each group has a one-line fix and **Why?**, which explains it. Tap a group to see its guests, each with buttons to call them or edit the number. A group can also have its own button:
+
+- **Call** or **Call all** — rings the guest, or puts the whole group on a [call list](/guests/call-guests).
+- **Ask them** — opens your own WhatsApp on the guest with a message ready, asking them to tap a link and press **Send**. Once they have, resend the announcement.
+- **Talk to Weddingkart** — messages our team, for problems such as billing.
+
+Above the groups is a one-line summary of what didn't reach whom; tap **Copy** to forward it to your team or the family. **Copy list** copies the guests with their numbers. Guests with a failed message who still received the announcement, on a later try or on another of their numbers, are grouped last under a collapsed *"N already got it"* heading. Landline numbers are tagged **Landline**, since a landline usually can't receive WhatsApp.
+
+The phone app lists failed guests under **Need follow-up** instead of in groups, with **Check** to open a number in WhatsApp and **Copy list** to copy them.
 
 **Download Report** saves a spreadsheet of the report to your device. While it's being built, the button reads **Preparing report…**.
 
@@ -255,7 +272,10 @@ If your event sends from [your own WhatsApp number](/account/own-whatsapp-number
     It's a free-form (write your own) message. WhatsApp only allows free-form messages inside an open chat, so the guest was sent a short opener first; your message is delivered once they reply.
   </Accordion>
   <Accordion title="Why does it say 'Not on WhatsApp'?">
-    WhatsApp reported that the number has no WhatsApp account. Check the number for typos or a missing country code, or reach the guest by phone.
+    We checked the number and found no WhatsApp account on it. Check it for typos, a missing country code or a landline, or reach the guest by phone.
+  </Accordion>
+  <Accordion title="Why does it say 'Hasn't accepted WhatsApp's terms'?">
+    The number is on WhatsApp, but the message wasn't delivered and WhatsApp doesn't say why. The most likely reason is that the guest hasn't accepted WhatsApp's latest terms. Ask them to accept the terms and send any message to the number the announcement came from, then resend.
   </Accordion>
   <Accordion title="Can I preview the message before guests get it?">
     Yes — tap **Send it to me** in the editor. The exact announcement arrives on your own WhatsApp.
