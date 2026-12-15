@@ -23,7 +23,7 @@ Your team can then export all collected IDs via Google Sheets and share the shee
 
 From each ID the AI tries to read the **holder's name**, **ID number**, **document type**, **date of birth** (or just the year of birth when the card only prints a year), **address**, **gender**, **father's name**, and **issue and expiry dates**. If a field isn't printed or can't be read, it's left blank. The AI never guesses a day or month of birth from a year alone.
 
-The document types it recognises are: **Aadhaar card**, **PAN card**, **Passport**, **Driving Licence**, **Voter ID**, **Ration card**, and **Visa**. Anything else is saved as **Unknown**.
+The document types it recognises are: **Aadhaar card**, **PAN card**, **Passport**, **Driving Licence**, **Voter ID**, **Ration card**, **Visa**, **Birth certificate** and **OCI card** (Overseas Citizen of India). Anything else is saved as **Unknown**. An OCI card is kept as its own document, separate from the guest's foreign passport.
 
 ### What happens when a guest sends an ID
 
@@ -172,7 +172,7 @@ Tap **ID Requirements & Status** on the ID Cards screen to track not just *wheth
 For each profile you choose:
 
 - **Profile name** — for example Domestic or Foreign.
-- **Accepted documents** — any one of these counts. Options: Aadhaar, PAN card, Passport, Driving Licence, Voter ID, Ration card, Visa.
+- **Accepted documents** — any one of these counts. Options: Aadhaar, PAN card, Passport, Driving Licence, Voter ID, Ration card, Visa, Birth certificate, OCI card.
 - **Also required** — documents needed on top, for example a Visa for foreign guests.
 - **Accept any document** — "Any ID on file counts as complete." You can't combine this with a list of accepted documents.
 
