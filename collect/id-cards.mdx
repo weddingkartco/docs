@@ -92,6 +92,7 @@ How pairing works:
 - The two photos must come from the **same guest** and arrive **within 10 minutes** of each other.
 - They must be opposite sides (never two fronts), and not two different document types — an Aadhaar front won't be paired with a PAN back.
 - If the two sides show a **different name or ID number**, they're never combined. This stops one guest's front being stitched to a relative's back.
+- Many Aadhaar backs carry no name or number, only a line like **W/O Mahesh Verma**. We use it: a **W/O** or **D/O** back belongs to a woman, an **S/O** back to a man, and never to the person it names. If that leaves only one front sent around the same time, and the AI agrees, the two are combined on their own. Otherwise you're asked.
 - Passports, PAN cards, single photos showing both sides, and multi-page PDFs are treated as **Front + Back** straight away — nothing to pair.
 - If only one side arrives, it stays on file and shows **Back not received** or **Front not received**. The guest is not asked for the missing side — ask them yourself in [Two-Way Chat](/collect/two-way-chat) if you need it.
 - If a guest sends two fronts close together, neither is combined automatically.
@@ -151,17 +152,17 @@ If you see:
 
 When Weddingkart can't be sure about an ID, it doesn't guess. It adds a question to the **To check** list instead. Tap **To check** on the ID Cards screen to open **Check ID cards**. The questions are grouped by type with a count, and at the top you see how many are waiting. Once everything is answered you'll see "You're all caught up."
 
-Tap **Start checking** to go through them one at a time. Each answer is saved straight away, you can stop any time, and **Skip for now** leaves a question for later. Tap a photo to open it full screen and zoom in. For a back with no front, tap **Find front** to pick the right front yourself.
+Tap **Start checking** to go through them one at a time. Each answer is saved straight away, you can stop any time, and **Skip for now** leaves a question for later. Not sure? Tap **Open chat** (or press **C** on a computer) to see the photo where the guest sent it, with the photos sent just before and after. **Back** returns you to the same question. Tap a photo to open it full screen and zoom in. For a back with no front, tap **Find front** to pick the right front yourself.
 
 | Question | What it means | Your options |
 | --- | --- | --- |
 | **Which side is this?** | The card couldn't be read as front or back. | **This is the front**, **This is the back**, or **This is not an ID card**. |
-| **Which front goes with this back?** | The AI has a guess for pairing a back with a front. | **Combine** the numbered front and back, or **None is the front, leave 1 on its own**. You can also tap **Find front** to look for it yourself. If you choose none, the back stays on its own, and you may be asked again if the same person sends another front that could fit. |
+| **Which front goes with this back?** | The AI has a guess for pairing a back with a front. | **Combine** the numbered front and back, or **None is the front, leave 2 on its own**. You can also tap **Find front** to look for it yourself. If you choose none, the back stays on its own, and you may be asked again if the same person sends another front that could fit. |
 | **Replace or keep?** | A new photo of a card you already have. | **Replace old 1 with new 2** or **Keep 1 and 2 as separate cards**. Photo 1 is the old one and photo 2 is the new one, by the day each was sent. If one was added by hand, we can't tell which is newer, so you pick: **Keep 1 · hide 2** or **Keep 2 · hide 1**. |
 | **Same number, different name** | Two cards show the same ID number but different names. | **Same person, choose which card to keep** or **Different people, keep both cards**. |
 | **Same number on N cards** | The same ID number appears on more than one card. | **Keep** one copy, keep all of them as separate cards, or combine a front and a back. |
 | **Number changed** | The number on a card changed when it was read again. | **Keep as one card** or **Split into front and back**. |
-| **2 cards in one photo** | One photo shows two ID cards. | **Keep 1 and 2 with this photo**. Both stay as separate cards, each showing the whole photo. |
+| **2 cards in one photo** | One photo shows two or more ID cards and we couldn't separate them. Usually we cut such a photo into one picture per card on our own, and match each front with its back. | **Keep 1 and 2 with this photo**. Both stay as separate cards, each showing the whole photo. |
 | **Hard to read** | The name is cut off or the photo is blurry. | **Photo is readable, keep it**, or **Skip for now**. |
 
 If the same card was sent more than once as separate fronts and backs, tap **Join a front and a back** on the **Same number on N cards** question and tick the best front and the best back. The button tells you what will happen, for example **Combine 2 + 1 · hide 3 4**: copies 2 and 1 become one card, and copies 3 and 4 are hidden behind it. Nothing is deleted. **Split** the combined card to bring them all back. A copy that already shows both sides is not hidden; it stays in your list as its own card.
@@ -262,7 +263,7 @@ To follow up only with guests you've already asked, tap **Pending** on the ID Ca
     Yes. Photos, images sent as documents, and PDFs all work. A multi-page PDF with several IDs is split into one ID card per document.
   </Accordion>
   <Accordion title="A guest sent the front and back separately. Why weren't they combined?">
-    They're only combined when both arrive from the same guest within 10 minutes, are opposite sides of the same type of ID, and don't show different names or ID numbers. Otherwise each side stays on file on its own.
+    They're combined when both show the same ID number, however far apart they arrive. A back with no number is matched with the fronts sent just before and after it: if only one can be right, they're combined, and if not, you're asked under **To check**. Until then each side stays on file on its own.
   </Accordion>
   <Accordion title="Will the guest be asked for the missing back side?">
     No. Guests get the same friendly confirmation either way. You'll see "Back not received" on the card and can ask them yourself.
