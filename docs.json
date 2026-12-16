@@ -69,6 +69,7 @@
               "collect/rsvp-management",
               "collect/travel-tickets",
               "collect/id-cards",
+              "collect/guest-files",
               "collect/two-way-chat"
             ]
           },
