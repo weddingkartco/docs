@@ -32,7 +32,7 @@ Put column headers in the first row and avoid merged cells. If your file has mor
 For this file, Weddingkart suggests groups such as `brideside=yes` and `groomside=yes` from the Yes/No columns, and offers each guest's hotel name as an attribute you can use in WhatsApp messages.
 
 <Tip>
-  Columns with only a few distinct values (up to 5, like Yes/No or a couple of hotel names) have their groups pre-selected for you. Columns with many values, like room numbers, are still offered as groups but not pre-selected. The same column can be used both as a group and as a guest attribute.
+  Columns with only a few distinct values (up to 5, like Yes/No or a couple of hotel names) have their groups pre-selected for you. Columns with many values, like room numbers, are still offered as groups but not pre-selected. Neither are columns where every value belongs to one guest, like a serial number. The same column can be used both as a group and as a guest attribute.
 
   Another way to split your list is by sheet: put bride's-side guests on a "Brideside" sheet and groom's-side guests on a "Groomside" sheet, and each sheet becomes a group.
 </Tip>
@@ -42,7 +42,7 @@ For this file, Weddingkart suggests groups such as `brideside=yes` and `groomsid
 - **Header row** — Weddingkart looks for the header in row 1 and, if it isn't there, in the next few rows, so a title line above the headers is fine. Headers like "Name" or "Members" are read as the name; "Phone", "Mobile", "Contact Number", "Phone 2", "Alternate Mobile", or "Spouse Phone" are read as phone numbers. A header like "Contact Name" or "Emergency Contact" is not treated as a phone column, because it usually holds a person's name.
 - **No header row at all** — if a sheet is just two columns (names and numbers) with no headers, Weddingkart reads every row as a guest and tells you which columns it used, for example: "Sheet 'Guests' had no header row — we read every row as a guest (Name = column 1, Phone = column 2). If that's wrong, fix the column mapping." If that guess is wrong, add a header row and re-upload. If it can't tell which column is the name, the sheet isn't imported and you'll see a warning asking you to add a 'Name' and 'Phone' header row and re-upload.
 - **Several numbers for one guest** — use separate phone columns, or put the numbers in one cell separated by a comma, semicolon, or slash (`98765 43210 / 91234 56789`). Notes next to a number, such as `9876543210 (office)`, are fine. A guest can have up to three numbers; the first number (in column order) is their main number.
-- **Group names** — groups made from columns are named `column=value` in lowercase (for example, `brideside=yes`, `hotel_name=the leela`). Groups made from sheet names are the sheet name in lowercase. If you already have a group with the same name in your wedding, the guests are added to that group rather than a new one, and it's pre-selected for you.
+- **Group names** — groups made from columns are named `column=value` in lowercase (for example, `brideside=yes`, `hotel_name=the leela`). Groups made from sheet names are the sheet name in lowercase. If you already have a group with the same name in your wedding, the guests are added to that group rather than a new one, and it's pre-selected for you. If your wedding already groups by a column (say `hotel=the leela`), new values in that column (up to 5) are pre-selected too.
 - **Per-guest info names** — each attribute is named after its column in lowercase with underscores, so "Hotel Name" becomes `{{hotel_name}}`.
 
 ## Import steps
@@ -67,7 +67,9 @@ For this file, Weddingkart suggests groups such as `brideside=yes` and `groomsid
     Tap **Next: Choose Groups** to continue.
   </Step>
   <Step title="Review groups">
-    On **Review Groups**, Weddingkart shows the groups it found. Use **Select all**, **Suggested**, or **Clear all**, or tick groups one by one. You don't need to import every group — only select the ones you'll use for sending announcements. Groups are optional: tap **Continue without groups** to import guests ungrouped.
+    On **Review Groups**, Weddingkart shows the groups it found. Use **Select all** or **Clear all**, or tick groups one by one; **Reset to suggested** brings back the groups Weddingkart picked. You don't need to import every group — only select the ones you'll use for sending announcements. Groups are optional: tap **Continue without groups** to import guests ungrouped.
+
+    In the web app, groups made from a column sit together on one line, such as "hotel, 3 groups". Tap a line to open or close it. Columns with one guest per value, like a serial number, start closed, and so do columns with more than 12 values. A long column shows its first 12 groups; tap **Show N more** for the rest.
 
     To put everyone in the file into one group, use **Add everyone in this file to a group** at the top. Type a new group's name, or start typing and pick one of your groups (each shows how many guests it has). A new name creates the group when you import. If you started the import from inside a group, that group is already filled in; clear it if you don't want it. When the file's name says who is in it (for example `Bride side.xlsx`), Weddingkart offers it as a suggestion you can tap.
 
@@ -79,6 +81,8 @@ For this file, Weddingkart suggests groups such as `brideside=yes` and `groomsid
   </Step>
   <Step title="Choose per-guest info">
     On **Per-guest info**, pick which columns to import as guest attributes so you can use them in messages. Every column Weddingkart found is ticked to start with — untick any you don't need. If there's nothing to pick you'll see "We didn't find per-guest info in your sheet", with suggestions for columns you could add.
+
+    In the web app, each detail is one line. Tick the box to import it, or tap the line to see its values and how many guests have each one. If a detail is filled in only on repeat rows of guests already in the file, the line says it won't be added. Put the detail on the guest's first row to import it.
   </Step>
   <Step title="Confirm the import">
     Tap **Import Guests**. Guests are added, groups are created for every group you selected, and the chosen per-guest info is saved.
