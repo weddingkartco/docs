@@ -69,7 +69,7 @@ On the RSVP screen, open the **RSVP page** card and tap **Set up RSVP page**. Th
     This step applies once **Include events** is on. Three switches control what a guest sees on each event, and you can turn off anything you don't want to ask:
 
     - **Ask Yes / No / Not sure** is on by default. Turn it off and each event shows only the questions you added under that event: no Yes, No or Not sure, and no people count. Guests answer your questions for every event they see, and the form doesn't change anyone's RSVP. Use this when your own questions already cover who is coming.
-    - **Ask how many people are coming** is on by default and appears while **Ask Yes / No / Not sure** is on. Under **Yes**, the guest picks how many people are coming. Turn it off and a **Yes** counts as 1 person, or keeps the number the guest already gave you, for example by tapping **Attending - 3 People** on WhatsApp.
+    - **Ask how many people are coming** is on by default and appears while **Ask Yes / No / Not sure** is on. Under **Yes**, the guest picks how many people are coming. Turn it off and a **Yes** counts as 1 person, or keeps the number already saved for that event, for example from tapping **Attending - 3 People** on a WhatsApp message about that event. A number given for another event, or overall, is never borrowed.
     - **Ask for names of the people coming** appears while **Ask how many people are coming** is on. It is off by default, so guests pick a number. Turn it on and guests tick who comes to each event, and the people count comes from the names.
 
     If you add your own "How many guests are coming?" question, turn off **Ask how many people are coming** so guests aren't asked twice.
@@ -77,9 +77,11 @@ On the RSVP screen, open the **RSVP page** card and tap **Set up RSVP page**. Th
     While **Ask Yes / No / Not sure** is on, you can also change the heading above the events and the words on the buttons. See **Your words for the question and buttons** below.
   </Step>
   <Step title="Or ask once for the whole wedding">
-    With **Include events** off, turn on **Ask if they're coming to the wedding**. It is off by default. Guests then see one question, **Will you be joining us for the celebrations?** unless you change the words, and answer **Yes**, **No** or **Not sure**. Under it, **Ask how many people are coming** works as it does for events: it is on by default, and with it off a **Yes** counts as 1 person, or keeps the number the guest already gave you.
+    With **Include events** off, turn on **Ask if they're coming to the wedding**. It is off by default. Guests then see one question, **Will you be joining us for the celebrations?** unless you change the words, and answer **Yes**, **No** or **Not sure**. Under it, **Ask how many people are coming** works as it does for events: it is on by default, and with it off a **Yes** counts as 1 person, or keeps the number already saved on that same answer.
 
-    The answer is the guest's RSVP, the same one the WhatsApp RSVP buttons set. A guest who already tapped **Attending - 3 People** on WhatsApp opens the page with **Yes** and 3 people already picked. Their answer counts for every event they are invited to, and their latest answer wins, whether it came from this page or from WhatsApp. Answers they gave event by event on another form stay, unless they would change the RSVP they just gave.
+    The answer is saved once, as the guest's **Whole wedding** answer, the same one a whole-wedding WhatsApp RSVP message sets. A guest who already tapped **Attending - 3 People** on a whole-wedding message opens the page with **Yes** and 3 people already picked. Nothing is copied to your events: the answer is not written to any event. Their latest answer wins, whether it came from this page or from WhatsApp.
+
+    If the guest earlier gave a different answer for a single event, that answer stays. The page then asks whether it should change too, with two buttons, for example **Change to No** and **Keep Yes**.
 
     Turn **Include events** on and the form asks per event instead. Turn events off again and the whole-wedding question comes back as you left it.
   </Step>
@@ -227,7 +229,9 @@ You can also change a guest's RSVP yourself — useful when a guest tells you by
     Go to your guest list and tap the guest's name.
   </Step>
   <Step title="Set the RSVP">
-    Set **RSVP** to **Yes**, **No**, or **Not Answered**. If you pick **Yes**, choose the party size in **RSVP No of Guests** (1–9). For **No** and **Not Answered**, the headcount is fixed at 0.
+    In a wedding without events, set **RSVP** to **Yes**, **No**, or **Not Answered**. If you pick **Yes**, choose the party size in **RSVP No of Guests** (1–9). For **No** and **Not Answered**, the headcount is fixed at 0.
+
+    In a wedding with events, the single **RSVP** picker isn't shown. Under **RSVP by event**, tap an event's card, pick **Yes**, **Not sure** or **No**, and for **Yes** choose how many people are coming (1–9). Do this for each event you want to change.
   </Step>
   <Step title="Save">
     Tap **Save**. The guest isn't messaged — changes you make yourself never send an automatic reply.
@@ -245,7 +249,7 @@ If the **WhatsApp Bot** is switched on for your wedding, it reads replies like t
 
 The bot follows a few fixed rules when it records an answer:
 
-- **Only the event the guest means.** The answer is saved for the event they name, or the one your last RSVP message asked about. If they decline everything, every event they're invited to is marked No.
+- **Only the event the guest means.** The answer is saved only for the event or events the guest names, or the ones your last RSVP message asked about. If that message asked about no event (an announcement sent before you could choose events), the answer is saved as **Whole wedding**. If they decline everything, every event answer they gave is changed to No, after they confirm.
 - **It asks before changing an answer.** If a guest switches between Yes and No, or lowers their headcount, the bot asks "Should I change your RSVP…?" with two buttons, and changes it only when they confirm.
 - **It never changes an answer your team set.** The chat is flagged **Needs attention** instead, with what the guest said, so you can decide.
 - **Good wishes aren't an RSVP.** Greetings, congratulations and shared tickets don't change anyone's answer.
@@ -289,7 +293,9 @@ Details worth knowing:
 
 ## Ask about one event with buttons
 
-By default, a guest's tap on an RSVP button answers for the **whole wedding**. If your wedding has several events, you can instead tie one RSVP announcement to **one event**, for example "Are you coming to the Mehendi?". The guest's tap is then saved for that event only, and their answers for your other events stay as they were.
+If your wedding has events, an RSVP announcement with buttons must say which events it asks about, for example "Are you coming to the Mehendi?". You choose one or more events. A guest's tap is saved only for the events you chose. Nothing is copied to your other events, and the guest's answers for them stay as they were.
+
+A wedding without events has one RSVP, so there is nothing to choose.
 
 ### When you will see it
 
@@ -301,50 +307,53 @@ The **RSVP for** and **Replies** rows appear on the **My Announcement** screen (
 
 If the template has no RSVP buttons (a plain announcement, a voice call, or a message you typed freely), neither row is shown. The **Replies** row is shown for every announcement whose template has RSVP buttons, even when you have no events.
 
-### Pick the event
+### Pick the events
 
 <Steps>
   <Step title="Open the announcement">
     Go to **Announcements** and open an RSVP announcement that hasn't been sent yet (or create one as described in [Send an RSVP request](#send-an-rsvp-request)).
   </Step>
   <Step title="Tap RSVP for">
-    Under the preview you see **RSVP for**, with the line *Where guests' button answers are saved.* It shows **Whole wedding** until you pick an event. Once you pick one, the row shows the event's date and who is invited, for example *Sun 2 May · Family · 38 guests*.
+    Under the preview you see **RSVP for**, with the line *Where guests' button answers are saved.* It shows **Choose events** until you tick one or more. Once you have, the row shows the event names. With exactly one event it also shows the date and who is invited, for example *Sun 2 May · Family · 38 guests*.
   </Step>
-  <Step title="Choose one event">
-    A list opens with **Whole wedding** (*Answers count for every event, as today.*) and each of your events, with its date and who is invited. Pick one and tap **Done**. The sheet reminds you: *You can't change this after the announcement is sent.*
+  <Step title="Choose the events">
+    A list opens, titled **Which events does this message ask about?** Each of your events has a tick box, with its date and who is invited. Nothing is ticked to start with. Tick one or more and tap **Save events**. The sheet reminds you: *Answers are saved only for the events you tick. You can't change this after the announcement is sent.*
   </Step>
 </Steps>
 
-Back on the announcements list, an announcement tied to an event shows a small **RSVP · Mehendi** tag (with your event's name), so you can tell it apart from whole-wedding RSVP requests.
+If you tap **Send** or **Schedule** without choosing, the same list opens first. Save your events, then tap **Send** or **Schedule** again. (A quick send from a chat, and a scheduled send, go on by themselves once you have saved.)
 
-You can pick only **one event per announcement**. To ask about two events, send two announcements, or use the [RSVP page link button](#let-guests-answer-on-a-page), where a guest answers for every event they're invited to on one page.
+Back on the announcements list, an announcement tied to an event shows a small **RSVP · Mehendi** tag (with your event's name).
+
+One announcement can ask about several events. With several ticked, a guest's tap answers the ticked events they are invited to. You can also use the [RSVP page link button](#let-guests-answer-on-a-page), where a guest answers for every event they're invited to on one page.
 
 ### Who should get it
 
-When you pick **Send to** for an announcement tied to an event, a blue note says *Button answers on this announcement are saved for* your event. If you pick an event that is only for some groups **before you first open Send to** for a new announcement, Weddingkart starts with the groups invited to that event and adds *We started with the groups invited to* your event. You can change the selection. Weddingkart never changes an audience that was already saved, so if you opened **Send to** before picking the event, choose the groups yourself.
+When you pick **Send to** for an announcement tied to an event, a blue note says *Button answers on this announcement are saved for* your event (or your events). If you pick an event that is only for some groups **before you first open Send to** for a new announcement, Weddingkart starts with the groups invited to that event and adds *We started with the groups invited to* your event. You can change the selection. Weddingkart never changes an audience that was already saved, so if you opened **Send to** before picking the event, choose the groups yourself.
 
 You are **not blocked** from sending to guests who aren't invited to the event, but the app warns you:
 
 - On **Send to**, the footer shows a line such as *12 aren't invited to Mehendi* (or *1 isn't invited to Mehendi*). Each group that isn't invited to the event says *Not invited to Mehendi* under its name.
 - On **Preview Guest List**, a warning banner reads *12 guests aren't invited to Mehendi* (or *1 guest isn't invited to Mehendi*), followed by *They'll still get this. If they tap a button, their answer is saved for Mehendi.* A line below it says *Button answers are saved for Mehendi*.
 
-Guests who aren't invited still receive the message. If one of them taps a button, the answer **is saved** for that event, as if your team had invited them and marked their answer yourself. A guest who is invited to no event at all behaves the same way. If your event is open to everyone, nobody counts as not invited and no warning appears.
+Guests who aren't invited still receive the message. If one of them taps a button, the answer **is saved** for that event, as if your team had invited them and marked their answer yourself. A guest who is invited to no event at all behaves the same way. With several events ticked, a guest counts as invited when invited to any one of them, and the tap is saved for the ticked events they are invited to; a guest invited to none of them has it saved for all the ticked events. If your event is open to everyone, nobody counts as not invited and no warning appears.
 
 ### What is saved when a guest taps
 
 | Guest taps | What is saved for the event |
 | --- | --- |
-| **Attending** | Yes for that event. If the guest already gave a number of people for this event, it is kept. Otherwise their overall number from earlier is used, and if there is none, 1. |
+| **Attending** | Yes for that event. If the guest already gave a number of people for this event, it is kept. Otherwise it is 1. A number given for another event, or overall, is never borrowed. |
 | **Attending - N People** | Yes for that event, with exactly N people (the guest's whole party, including themselves). The most that can be saved is 9. |
 | **Not attending** | No for that event, with 0 people. |
 | **Maybe** (a button set up as **RSVP: Maybe**) | Maybe for that event, with 0 people. |
 
-The guest's answers for **other events are not touched** by the tap. The tap shows up in the guest's [RSVP history](#see-how-an-rsvp-changed) under the event's name, with the source **WhatsApp button**.
+The guest's answers for **other events are not touched** by the tap, and the answer is not copied to them. The tap shows up in the guest's [RSVP history](#see-how-an-rsvp-changed) under the event's name, with the source **WhatsApp button**.
 
 **How event answers combine with whole-wedding answers**
 
-- A guest who answered **No** for Mehendi and later taps a whole-wedding **Attending** on a different announcement **stays No for Mehendi**. A tap on an announcement that isn't tied to an event doesn't overwrite an answer the guest gave for a specific event.
-- A guest who taps a whole-wedding **Not attending** is marked **No for every event**, including events they answered Yes to earlier. This is how whole-wedding **Not attending** has always worked.
+- Announcements already sent with **Whole wedding** (before you could choose events), and forms with **ask once for the whole wedding** on, still save one answer, shown as **Whole wedding**. It is not written to any event.
+- A guest who answered **No** for Mehendi and later taps a whole-wedding **Attending** on a different announcement **stays No for Mehendi**. That answer isn't overwritten. Instead the guest is asked whether it should change too: on WhatsApp with two buttons, on the form page with **Change to Yes** / **Keep No**.
+- A guest who taps a whole-wedding **Not attending** gets one **Whole wedding** answer of No. Event answers they gave earlier, such as Yes for the Mehendi, stay, and the guest is asked whether each should change too, in the same way.
 - If the guest taps the same button on the same message again, or a duplicate delivery arrives, nothing changes and no second reply is sent.
 
 **The overall RSVP.** A guest's overall answer (the one used for **Yes**, **Maybe**, **No** and **Pending** counts on the RSVP screen) is worked out from their event answers: **Yes** if they said yes to any event, otherwise **Maybe** if they said maybe to any, **No** only once they've said no to every event they count for, and otherwise still **Not answered**. The overall number of people is the largest number given for any event they said yes to.
@@ -355,22 +364,22 @@ Guests get an automatic reply after they tap once the replies are on (a new anno
 
 **With an event picked, the default replies name the event.** Until you write your own words, an accepting guest gets a thank-you that mentions the event and its date, for example "Thank you! We've noted your RSVP for the *Mehendi* on Sun 2 May, 7:00 PM. See you there!" (for an event with a time but no date: "…for the *Mehendi* at 7:00 PM…"; for more than one person: "We've noted 3 guests for the *Mehendi*…"). A declining guest gets a short "Sorry you'll miss the *Mehendi*. We hope to see you at the other functions." A maybe guest gets "No worries, we've noted you as a maybe for the *Mehendi*…". These are the default replies for an announcement tied to an event.
 
-**Event variables.** The **Smart Variables (Click to Insert)** chips in the replies editor also include the event when one is picked: `{{event_name}}`, `{{event_date}}`, `{{event_time}}`, `{{event_when}}` (date and time together, for example "Sat 2 May, 7:00 PM") and `{{event_venue}}`. For example, "see you at {{event_name}} ({{event_date}})" becomes "see you at Mehendi (Sat 2 May)". A field that is blank for the event is left out. These variables only fill in on an announcement tied to an event. If an announcement's own words use `{{event_name}}`, `{{event_date}}`, `{{event_time}}` or `{{event_when}}` but it no longer has an event (you set it back to **Whole wedding**, or copied it to another wedding), those words aren't sent: guests get the standard reply instead, so nobody receives a message with a blank where the event should be. **GUEST_NAME** and **NUM_GUESTS** work as in any reply. **NUM_GUESTS** is the number of people **saved** for the guest for this event (so a plain **Attending** from a guest who earlier said 4 gets a reply saying 4).
+**Event variables.** The **Smart Variables (Click to Insert)** chips in the replies editor also include the event when one is picked: `{{event_name}}`, `{{event_date}}`, `{{event_time}}`, `{{event_when}}` (date and time together, for example "Sat 2 May, 7:00 PM") and `{{event_venue}}`. For example, "see you at {{event_name}} ({{event_date}})" becomes "see you at Mehendi (Sat 2 May)". A field that is blank for the event is left out. These variables only fill in on an announcement tied to an event. If an announcement's own words use `{{event_name}}`, `{{event_date}}`, `{{event_time}}` or `{{event_when}}` but it no longer has an event (it was sent before you could choose events, or you copied it to another wedding), those words aren't sent: guests get the standard reply instead, so nobody receives a message with a blank where the event should be. **GUEST_NAME** and **NUM_GUESTS** work as in any reply. **NUM_GUESTS** is the number of people **saved** for the guest for this event (so a plain **Attending** from a guest who earlier said 4 for this event gets a reply saying 4).
 
-An announcement that is not tied to an event has its own replies too. It still saves the answer for the whole wedding.
+An announcement that is not tied to an event (one sent before you could choose events, or in a wedding without events) has its own replies too. It saves one answer, shown as **Whole wedding** in a wedding with events.
 
 ### After you send
 
-- **The event is locked.** Once the announcement has been sent (or while it is being sent or already queued), **RSVP for** shows a lock, and the screen says *Locked after sending. To ask about another event, duplicate this announcement.* Every guest's message must ask about the same event, so it cannot change. If you try anyway the app says *This announcement has been sent. To ask about another event, duplicate it.*
-- **See who has answered.** Under the lock, tap **See guests' answers for** *(the event)* to open the guest table (**Guests** → **Table**) on that event. It lists only the guests invited to it, with each guest's answer. Those answers come from every place a guest can answer (this announcement's buttons, the RSVP form, chats and calls), not only from this announcement. A family member whose main contact answers for the family is counted in that contact's row (*+2* and so on), not listed on their own. The filter chip above the table (for example *Reception: Awaiting reply, No, Not sure, Yes*) is what hides the guests who aren't invited; remove it to see everyone. Use the **Event** picker to switch to another event, or **All columns** to go back to the whole table. For a whole-wedding announcement the link says **See guests' answers** and opens the whole guest table.
+- **The events are locked.** Once the announcement has been sent (or while it is being sent or already queued), **RSVP for** shows a lock, and the screen says *Locked after sending. To ask about another event, duplicate this announcement.* Every guest's message must ask about the same events, so they cannot change. If you try anyway the app says *This announcement has been sent. To ask about another event, duplicate it.*
+- **See who has answered.** Under the lock, tap **See guests' answers for** *(the event)* to open the guest table (**Guests** → **Table**) on that event. It lists only the guests invited to it, with each guest's answer. Those answers come from every place a guest can answer (this announcement's buttons, the RSVP form, chats and calls), not only from this announcement. A family member whose main contact answers for the family is counted in that contact's row (*+2* and so on), not listed on their own. The filter chip above the table (for example *Reception: Awaiting reply, No, Not sure, Yes*) is what hides the guests who aren't invited; remove it to see everyone. Use the **Event** picker to switch to another event, or **All columns** to go back to the whole table. For an announcement that asks about several events, or one sent with **Whole wedding**, the link says **See guests' answers** and opens the whole guest table.
 - **To ask about another event, duplicate the announcement.** The copy has not been sent, so you can pick a different event. It keeps the original's reply words and pictures, but its replies start off: turn them on before you send it. A copy Ask Weddingkart makes for you (for example a resend for guests who haven't replied) works the same way: its replies start off too. A copy sent to another wedding also starts with its replies off, with the standard pictures, and keeps the words. (If the original's event has since been deleted, the copy starts without an event.)
 - **The replies stay editable** after sending. New words apply to taps from then on; replies already sent aren't changed.
 - **If you delete the announcement** after sending it, guests who tap its buttons later are still saved for the event.
-- **If you delete the event after sending**, the **RSVP for** row shows **Event deleted** (*Button taps on this announcement are no longer saved.*). Taps on it are **not saved** and the guest gets no automatic reply, but the tap still arrives in your [Two-Way Chat](/collect/two-way-chat) inbox. If you delete an event before sending, the announcement is simply treated as a whole-wedding RSVP.
+- **If you delete the event after sending**, the **RSVP for** row shows **Event deleted** (*Button taps on this announcement are no longer saved.*). Taps on it are **not saved** and the guest gets no automatic reply, but the tap still arrives in your [Two-Way Chat](/collect/two-way-chat) inbox. If you delete an event before sending, it is taken off the announcement. If it was the only one, the list opens again when you send, so you choose events first.
 
 ### Reminders for one event
 
-An event announcement asks about one event, so the best reminder audience is the guests who haven't answered **that event**. The **RSVP: Not Responded** group is based on each guest's overall answer, so a guest who has said yes to Haldi but hasn't answered the Mehendi would not be in it. Choose the guests you still need on **Send to**, then send the same announcement again (or a duplicate) to them. You can see each guest's answer for an event on their page. Weddingkart does not yet leave out guests who already answered the event automatically.
+An event announcement asks about particular events, so the best reminder audience is the guests who haven't answered **that event**. The **RSVP: Not Responded** group is based on each guest's overall answer, so a guest who has said yes to Haldi but hasn't answered the Mehendi would not be in it. Choose the guests you still need on **Send to**, then send the same announcement again (or a duplicate) to them. You can see each guest's answer for an event on their page. Weddingkart does not yet leave out guests who already answered the event automatically.
 
 ### Common questions about event buttons
 
@@ -379,7 +388,7 @@ An event announcement asks about one event, so the best reminder audience is the
     You can't change the event after sending, because guests have already received a message that asks about that event. Duplicate the announcement, pick the right event on the copy, and send it to the guests who should get it. Taps on the first announcement stay saved for the event you picked on it. If a guest tapped the wrong event's message, change their answer yourself from their page (see [Changing a response](#changing-a-response)).
   </Accordion>
   <Accordion title="Can one message ask about two events?">
-    No. One announcement answers for one event. To ask about several events in one go, send the RSVP page link button instead: the guest answers every event they're invited to on one page. See [Let guests answer on a page](#let-guests-answer-on-a-page).
+    Yes. Tick both under **RSVP for**. A guest's tap then answers the ticked events they are invited to. You can also send the RSVP page link button instead: the guest answers every event they're invited to on one page. See [Let guests answer on a page](#let-guests-answer-on-a-page).
   </Accordion>
   <Accordion title="Why does a guest show Not answered overall after saying No to Mehendi?">
     A guest's overall answer is worked out from all the events they count for. **No** only shows overall once they have said no to every one of them. A guest who said no to Mehendi but hasn't answered the Sangeet is still not answered overall. Their Mehendi answer is saved and shows on their page and in **RSVP History**.
@@ -388,13 +397,16 @@ An event announcement asks about one event, so the best reminder audience is the
     Their answer is saved for that event as if your team had invited them, and they get the automatic reply. The Send to and Preview Guest List screens warned you about those guests before you sent.
   </Accordion>
   <Accordion title="A guest said No on this announcement, then tapped Attending on a whole-wedding one. Which wins?">
-    The event answer stays **No** for that event. Whole-wedding **Attending** doesn't overwrite what the guest chose for a specific event. If they want to come, ask them to tap **Attending** on this announcement again, or update the guest yourself.
+    The event answer stays **No** for that event. Whole-wedding **Attending** is saved as one **Whole wedding** answer and doesn't overwrite what the guest chose for a specific event. The guest is asked whether the event answer should change too. If they want to come to that event, they can say so, tap **Attending** on this announcement again, or you can update the guest yourself.
   </Accordion>
   <Accordion title="A guest said Yes to the Mehendi, then tapped Not attending on a whole-wedding message. What now?">
-    A whole-wedding **Not attending** marks every event No, including the Mehendi. The guest can tap **Attending** on the Mehendi announcement again to answer yes for that event.
+    The whole-wedding **Not attending** is saved as a **Whole wedding** answer of No. The Yes for the Mehendi stays, and the guest is asked whether it should change to No too. Your team is told as well, in case the guest doesn't answer. The guest can also tap **Attending** on the Mehendi announcement again to confirm yes for that event.
   </Accordion>
   <Accordion title="How many people are saved if the guest taps plain Attending?">
-    If the guest already gave a number for that event, it stays. Otherwise the number they gave overall is used, and if there is none, it is 1. Tapping **Attending - N People** sets exactly N (at most 9).
+    If the guest already gave a number for that same answer, it stays. Otherwise it is 1. A number given for another event, or overall, is never borrowed. Tapping **Attending - N People** sets exactly N (at most 9).
+  </Accordion>
+  <Accordion title="I tapped Send and a list of events opened. Why?">
+    In a wedding with events, an RSVP announcement with buttons has to say which events it asks about, so nothing is saved for an event you didn't mean. Tick one or more and tap **Save events**, then tap **Send** again.
   </Accordion>
   <Accordion title="Can I change the reply words after the announcement went out?">
     Yes. The event is locked, but the replies are not. New words apply to taps from then on; guests who already got a reply keep what they received.
@@ -403,7 +415,7 @@ An event announcement asks about one event, so the best reminder audience is the
     Yes. The replies belong to each announcement: open it, tap **Replies**, and change the switch or the picture on the tab you want. Other announcements aren't affected.
   </Accordion>
   <Accordion title="Why don't I see RSVP for on my announcement?">
-    It is shown only when the template has RSVP buttons and your wedding has events. Free-typed messages, voice call announcements and templates without RSVP buttons don't show it. A template you made yourself shows it once its buttons are set up (see [Use your own RSVP templates](#use-your-own-rsvp-templates)).
+    It is shown only when the template has RSVP buttons and your wedding has events. A wedding without events has one RSVP, so there is nothing to choose. Free-typed messages, voice call announcements and templates without RSVP buttons don't show it. A template you made yourself shows it once its buttons are set up (see [Use your own RSVP templates](#use-your-own-rsvp-templates)).
   </Accordion>
   <Accordion title="The event was deleted after I sent the announcement. Are the answers lost?">
     Taps that came in before you deleted the event are kept as they were saved. Taps after the deletion are not saved and get no automatic reply, but they still reach your Two-Way Chat inbox.
