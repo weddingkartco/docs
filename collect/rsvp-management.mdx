@@ -243,6 +243,13 @@ Some guests reply in words — "Yes, we'll be 3 of us" — instead of tapping a 
 
 If the **WhatsApp Bot** is switched on for your wedding, it reads replies like this and records the RSVP and headcount for you. When a guest says they're not sure yet, the bot records them as **Maybe** rather than marking them as Yes. Guests on a [voice call announcement](/announcements/voice-announcements) can also give their RSVP on the call, and it's recorded the same way.
 
+The bot follows a few fixed rules when it records an answer:
+
+- **Only the event the guest means.** The answer is saved for the event they name, or the one your last RSVP message asked about. If they decline everything, every event they're invited to is marked No.
+- **It asks before changing an answer.** If a guest switches between Yes and No, or lowers their headcount, the bot asks "Should I change your RSVP…?" with two buttons, and changes it only when they confirm.
+- **It never changes an answer your team set.** The chat is flagged **Needs attention** instead, with what the guest said, so you can decide.
+- **Good wishes aren't an RSVP.** Greetings, congratulations and shared tickets don't change anyone's answer.
+
 ## Send reminders
 
 To follow up with guests who haven't responded, resend the RSVP announcement. Instead of sending to your entire guest list, target only non-respondents using the auto-created **RSVP: Not Responded** group. Guests who already confirmed will not receive a second request.
