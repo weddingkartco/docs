@@ -206,12 +206,23 @@ Open the **Wedding Homepage** and tap **RSVP & Forms**. The screen has two tabs,
 
 ### Headcount
 
-The **Headcount** tab starts with one number for the wedding.
+The **Headcount** tab shows what your guests were asked. If they were only asked about the wedding, or about one event, you see one number. Once they were asked about several events, each event comes first with its own number. The screen changes by itself; there is nothing to switch on.
 
-- **The big number.** When guests were asked about one event, or about the wedding as a whole, it is how many **people** are coming, counted from the party sizes guests gave. Under it a bar splits the guests who were asked into coming, not sure, can't come and waiting.
-- **The lines.** **Coming**, **Not sure**, **Can't come** and **Waiting**, each with a number of **guests** (contacts on your list, not people). Tap a line to open the guests with that answer.
-- **One row per event, only when needed.** An event gets its own row only once guests were asked about it, or answered it. A row shows the event's name, for example *420 asked, 58 still to reply*, the people coming, and its own bar. When there is more than one row, the big number reads **Coming to at least one event** and counts guests. Tap a row to open that event's guests.
-- **Not asked yet.** A line such as *12 guests haven't been asked yet* counts guests nobody has asked and who have not answered.
+**Asked about the wedding, or one event**
+
+- **The big number**, for example **Coming to the wedding**, is how many **people** are coming, counted from the party sizes guests gave. Under it a bar splits the guests who were asked into yes, not sure, can't come and no reply yet.
+- **The lines.** **Said yes**, **Not sure**, **Can't come** and **No reply yet**, each with a number of **guests** (contacts on your list, not people). A line with no guests is left out. Tap a line to open the guests with that answer.
+
+**Asked about several events**
+
+- **Each event, in date order.** You see its name, the **people** coming, a bar, and the guests behind it, for example *80 coming, 25 can't, 40 no reply yet*. Tap an event to open its guests. An event appears only once guests were asked about it, or answered it.
+- **Coming to at least one event** is further down. It counts guests, and a guest coming to two events counts once.
+
+**Below the numbers**
+
+- **Meals so far** adds up the meal numbers guests gave on your RSVP form, for example *120 non-veg, 95 veg*. It shows when an active form asks how many veg or non-veg guests are coming, and counts only guests who are coming.
+- **Said yes, gave no number** counts guests who are coming but didn't say how many. Tap it to see who they are and ask them. It is hidden when most of your guests gave no number, because then you probably didn't ask for one.
+- **Not asked yet** counts guests nobody has asked and who have not answered.
 - **Your RSVP form.** A card shows the main form, with **Open form** to edit it. These numbers come from the answers guests give on it and on WhatsApp.
 - **See every guest's answer** opens the whole RSVP sheet (see below).
 - **Send an RSVP message** appears once guests have been asked. **Export** appears once answers have come in, for people who may download guest data. **Export** opens **Download data**, where **Sync now** under Google Sheet updates the sheet (see [Google Sheets](/account/google-sheets-integration)) and **Download** gives an Excel file.
@@ -220,27 +231,28 @@ Before anyone is asked, the tab says **Nobody has been asked yet** and offers wa
 
 ### Remind
 
-The button at the bottom of the screen is **Remind the 54 who haven't replied** on **Headcount**, and **Remind 55 about the RSVP** on **Forms**. It shows only while at least one guest is waiting. Only people who can send announcements can send the reminder. Tap it and Weddingkart starts an announcement to the group **RSVP: Asked, No Reply**. You pick the template, and you can change the guests on the **Send to** step. Nothing is saved or sent until you do. See [Send reminders](#send-reminders).
+The button at the bottom of the screen is **Remind the 54 who haven't replied** on **Headcount**, and **Remind 55 about the RSVP** on **Forms**. It shows only while at least one guest hasn't replied. Only people who can send announcements can send the reminder. Tap it and Weddingkart starts an announcement to the group **RSVP: Asked, No Reply**. You pick the template, and you can change the guests on the **Send to** step. Nothing is saved or sent until you do. See [Send reminders](#send-reminders).
 
 ### The RSVP sheet in the Guest Hub
 
-Tapping a line, a row or **See every guest's answer** opens the **RSVP** sheet. It has one row per guest and one column per event. Guests answering for the whole wedding in a wedding without events get one **Wedding** column. It also shows your RSVP form's questions as columns on a laptop-size window.
+Tapping a line, a row or **See every guest's answer** opens the **RSVP** sheet. It has one row per guest and one column per event. Guests answering for the whole wedding in a wedding without events get one **Wedding** column. On a laptop-size window, each event's heading also shows how many guests said yes, no, not sure or haven't replied, and your RSVP form's questions are columns too. With two or more forms, the questions sit under their form's name. A question that asks for a number shows its total. Questions you removed from your forms are hidden unless a guest answered them.
 
-- **Chips.** **Everyone**, **Waiting**, **Not sure** and **Can't**, each with a count. Tapping **Coming** from the Headcount tab adds a **Coming** chip.
+- **Chips.** **Everyone**, **No reply yet**, **Not sure** and **Can't**, each with a count. **Gave no number** appears when some guests said yes without a number. Tapping **Said yes** on the Headcount tab adds a **Coming** chip.
 - **What a cell shows.** A number is that many people coming. Other cells show **Not sure**, **Can't**, **No reply yet** (asked, no answer) or **Not asked** (a dot: nobody has asked this guest about the event).
+- **No to the whole wedding.** A guest who said no to the wedding as a whole shows as **Can't** for every event they were asked about, unless they answered that event themselves.
 - **Change an answer.** Tap a cell to change that guest's answer for that event. Use the stepper (0 means can't come, 1, 2 and up mean coming with that many), **Not sure**, or **Clear the answer**. This is for people who can edit guests.
 - **Open a guest** to see all their answers and what happened to them.
-- **Top of the sheet.** **Remind** *N* **waiting**, **See it as a guest**, a search box and **Download as Excel**.
+- **Top of the sheet.** **Remind** *N*, **See it as a guest**, a search box and **Download as Excel**.
 - **Event focus.** When you open one event, a chip says **Asked about** (the event). Tap its ✕ to show every event.
 
 ### How the numbers are calculated
 
 | What you see | What it means |
 | --- | --- |
-| **Coming** / **Can't come** / **Not sure** | The number of **guests** (contacts on your list) whose overall answer is Yes, No or Maybe. A guest who tapped **Attending - 4 People** counts as 1 guest and 4 people. |
-| **Waiting** | Guests who were asked and have not answered. |
+| **Said yes** / **Can't come** / **Not sure** | The number of **guests** (contacts on your list) whose overall answer is Yes, No or Maybe. A guest who tapped **Attending - 4 People** counts as 1 guest and 4 people. |
+| **No reply yet** | Guests who were asked and have not answered. |
 | **Not asked** | Guests nobody has asked and who have not answered. They are not in the bar. |
-| **People** | The party sizes of the guests whose overall answer is Yes. |
+| **People** | The party sizes of the guests who said Yes. |
 | **Asked** | Guests an RSVP announcement reached, or who have answered. Being invited to an event through a group is not being asked. |
 
 A guest's **overall answer** is worked out from everything they were asked and answered:
@@ -252,7 +264,7 @@ A guest's **overall answer** is worked out from everything they were asked and a
 
 Adding an event to a form asks a new question of everyone who has the form's link. A guest who had only said No can therefore go back to **not answered** until they answer the new event. Weddingkart checks this once a day, so the change can take until the next day to show.
 
-Each guest in the sheet shows their party size. For the total number of people coming, sync to Google Sheets: the **Summary** tab shows **Total Guests Attending (with plus ones)**, which adds up the headcount of every guest who answered Yes. The **RSVP and forms** tab has each guest's overall RSVP and each event's answer.
+Each guest in the sheet shows their party size. Your [Google Sheet](/account/google-sheets-integration) shows the same numbers as the app: the **Summary** tab has the people coming and the yes, no and no-reply counts for the wedding or for each event, and the **RSVP and forms** tab has each guest's answers.
 
 ### See how an RSVP changed
 
@@ -284,7 +296,7 @@ You can also change a guest's RSVP yourself — useful when a guest tells you by
 
 ## When a guest types instead of tapping
 
-Some guests reply in words — "Yes, we'll be 3 of us" — instead of tapping a button. A typed reply is **not** read as an RSVP button tap. It arrives in your [Two-Way Chat](/collect/two-way-chat) inbox like any other message, and the guest stays **Waiting** until something records their answer. You can:
+Some guests reply in words — "Yes, we'll be 3 of us" — instead of tapping a button. A typed reply is **not** read as an RSVP button tap. It arrives in your [Two-Way Chat](/collect/two-way-chat) inbox like any other message, and the guest stays at **No reply yet** until something records their answer. You can:
 
 - Update their RSVP yourself (see [Changing a response](#changing-a-response)), or
 - Reply in the chat and ask them to tap one of the buttons on the RSVP message.
@@ -408,7 +420,7 @@ The guest's answers for **other events are not touched** by the tap, and the ans
 - A guest who taps a whole-wedding **Not attending** gets one **Whole wedding** answer of No. Event answers they gave earlier, such as Yes for the Mehendi, stay, and the guest is asked whether each should change too, in the same way.
 - If the guest taps the same button on the same message again, or a duplicate delivery arrives, nothing changes and no second reply is sent.
 
-**The overall RSVP.** A guest's overall answer (the one behind **Coming**, **Not sure**, **Can't come** and **Waiting** on the **Headcount** tab) is worked out from their event answers and from what they were asked: **Yes** if they said yes to any event, otherwise **Maybe** if they said maybe to any, **No** only once they have said no to everything they were asked about, and otherwise still **Not answered**. The overall number of people is the largest number given for any event they said yes to. See [How the numbers are calculated](#how-the-numbers-are-calculated).
+**The overall RSVP.** A guest's overall answer (the one behind **Remind** and the chips on the RSVP sheet) is worked out from their event answers and from what they were asked: **Yes** if they said yes to any event, otherwise **Maybe** if they said maybe to any, **No** only once they have said no to everything they were asked about, and otherwise still **Not answered**. The overall number of people is the largest number given for any event they said yes to. See [How the numbers are calculated](#how-the-numbers-are-calculated).
 
 ### Replies for one announcement
 
@@ -478,7 +490,7 @@ An event announcement asks about particular events, so the best reminder audienc
 
 - **"Nobody has been asked yet"** — no RSVP message or form link has reached a guest. The Headcount tab says *Send the RSVP and the headcount appears here.* and offers ways to ask. On the RSVP sheet, tap **Send an RSVP message**.
 - **"No numbers yet"** — guests have been asked but nobody has answered. *The headcount appears here as guests reply.*
-- **"N guests haven't been asked yet"** — guests nobody has asked, left out of the bar.
+- **"Not asked yet"** — guests nobody has asked, left out of the bar.
 - **"Couldn't load your headcount."** — check your connection and try again.
 - **"No guests here"** — on the RSVP sheet, nobody fits the search or the chip you picked. Tap **Show everyone**.
 - **"Couldn't pick that image. Please try again."** — the image you chose for an automatic reply couldn't be opened. Pick it again, or try a different image.
@@ -502,17 +514,17 @@ An event announcement asks about particular events, so the best reminder audienc
   <Accordion title="What if a guest is bringing more than 9 people?">
     The largest button is **Attending - 9 People**, and the **RSVP No of Guests** picker on the guest's page also goes up to 9. For bigger families, add the extra members as separate guests on your list so each one's RSVP is tracked on its own.
   </Accordion>
-  <Accordion title="Why does Coming show 40 when I know about 90 people are coming?">
-    The lines under the big number (**Coming**, **Not sure**, **Can't come**, **Waiting**) count guests (contacts on your list), not people. A family that tapped **Attending - 4 People** counts as one guest and four people. The big number counts people when guests were asked about one event or the whole wedding. With several event rows it counts guests, and each row shows its own people count. For the full headcount, sync to Google Sheets and check **Total Guests Attending (with plus ones)** on the **Summary** tab.
+  <Accordion title="Why does Said yes show 40 when I know about 90 people are coming?">
+    The lines count guests (contacts on your list), not people. A family that tapped **Attending - 4 People** counts as one guest and four people. For the people, look at the big number for the wedding or the event. The **Summary** tab of your Google Sheet shows the same number as **People coming**.
   </Accordion>
   <Accordion title="Can a guest change their answer?">
     Yes. They tap a different button on the same RSVP message and the latest tap replaces the earlier one. If that announcement's replies are on, they get the matching automatic reply again. The change shows in **Activity**.
   </Accordion>
-  <Accordion title="A guest replied 'yes' as a text message. Why are they still Waiting?">
+  <Accordion title="A guest replied 'yes' as a text message. Why do they still show No reply yet?">
     Typed replies aren't read as button taps. Update the guest's RSVP yourself from their page, or ask them to tap a button on the RSVP message. If the WhatsApp Bot is on for your wedding, it can record typed answers for you.
   </Accordion>
   <Accordion title="Why don't the guests I asked add up to my guest list?">
-    **Waiting** counts only guests who were asked and haven't answered. Guests nobody has asked yet are not in the bar. The Headcount tab shows them in a line such as *12 guests haven't been asked yet*.
+    **No reply yet** counts only guests who were asked and haven't answered. Guests nobody has asked are on their own line, **Not asked yet**.
   </Accordion>
   <Accordion title="Will a reminder go to guests who already answered?">
     Not if you tap **Remind** or send it to **RSVP: Asked, No Reply** or **RSVP: Not Responded**. Those groups only contain guests who haven't answered, and they are worked out from each guest's current RSVP.
