@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "name": "Weddingkart",
   "theme": "almond",
-  "favicon": "https://icons.duckduckgo.com/ip3/weddingkart.gitbook.io.ico",
+  "favicon": "/favicon.png",
   "colors": {
     "primary": "#E8536A",
     "light": "#FDE8EC",
