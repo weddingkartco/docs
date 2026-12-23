@@ -37,12 +37,24 @@ The Master Sheet is split into these tabs:
 |---|---|
 | **Summary** | The first tab: the couple's names, the wedding ID and when the sheet was last updated. Then **People coming** and the guests who said yes, no, not sure or haven't replied, with one column for the wedding, or one per event when guests were asked about several. Below that: guests on the list, guests not asked yet, a [groom side and bride side table](#groom-side-and-bride-side), ID cards and travel tickets collected, and a guide to the other tabs. |
 | **RSVP and forms** | One row per guest, all RSVPs in one place: **Name** and phones, then each event's answer (RSVP, people and names), then the answers to your RSVP form questions, then the guest's overall RSVP, notes and guest groups. If guests were only asked about the wedding, there is one **Wedding** answer and no overall RSVP. An event gets columns only once guests were asked about it, or answered it. Each heading shows live totals, for example *Wedding · 210 people, 115 yes, 30 no, 45 no reply yet*. **No reply yet** means asked but not answered; **Not asked** means nobody has asked this guest. The first cell says when the sheet was last synced. Hover over the **Overall RSVP** heading to see how it is worked out, and over an event answer to see where it came from (RSVP form, WhatsApp button, chatbot, AI call or your team). Click a form's name to open it in the app. Details from your own uploaded guest list are on the **Guest Attributes** tab. |
-| **ID Cards** | One row per ID card a guest sent: sender name and phones, a **Document Link**, **ID Card Type**, the name, number, address, gender, and expiry date read from the card, and **Uploaded At**. Group columns are added at the end. |
+| **ID Cards** | One row per ID card, then one row for each person who still has to send one. See [ID Cards](#id-cards) below. |
 | **Travel Tickets** | One row per ticket: sender name and phones, a **Ticket Link**, **Mode** and **Mode Number**, **Person Name**, departure and arrival city, station or airport code, terminal, date, and time, plus **PNR**, **Coach**, **Seat / Berth**, **Class**, **Booking Status**, and **Requires Late Pickup**. Group columns are added at the end. |
 | **Other Files** | Any other files guests sent, with a **File Link** and when they were sent |
 | **Guest Attributes** | **Name** and phones, then one column for each custom guest attribute you use |
 | **Travel Desk** | One row per guest on your guest list, with their arrival and departure side by side: date, time, flight or train number, station or airport, people, PNR and driver. Also their ID cards, room, notes, a **Check** column for things to verify, and **Files not used**. |
 | **Persons (Beta)** | One row per person, not per guest: everyone named on a ticket, every guest with no ticket yet, people known only from an ID card a guest sent, and last the guests who said no. See [Persons (Beta)](#persons-beta) below. |
+
+### ID Cards
+
+The top of the **ID Cards** tab shows how many people have an ID, how many are still to send, and the count for the groom side and the bride side.
+
+- **One row per card.** A front and a back that were combined are one row, and extra copies of the same card are not repeated.
+- **ID card** opens the photo.
+- **Guest on your list** says which guest the card belongs to, going by the name printed on it. **Maybe** and a name means we aren't sure. **Not on guest list** means nobody on your list has that name.
+- **Status** is **Front and back**, **Front only**, **Back only**, **Received**, or **No ID yet** for people who still have to send one. **Who to ask** says which guest to message for them.
+- **Needs a look** tells you what to check, for example a back with no front or an expired ID.
+- **Checks**, further right, has details such as who sent the card and when, how the front and back were joined, and hidden copies. Your guest groups are the last columns.
+- **ID number, date of birth, age, gender, address and expiry are left out.** To add them, turn on [Show ID details in the Google Sheet](/wedding-setup#show-id-details-in-the-google-sheet), then sync.
 
 ### Groom side and bride side
 
@@ -196,7 +208,7 @@ Re-sync the sheet right before sharing with your catering or logistics team to m
     Check your access role on the wedding. View Only team members can open the sheet but can't sync it. Ask an Admin to change you to Member.
   </Accordion>
   <Accordion title="A guest's ticket or ID card is missing from the sheet">
-    The sheet only includes documents Weddingkart has received. Check the guest in the app first. If the document is there, tap **Sync Now** and wait for the sync to finish.
+    The sheet only includes documents Weddingkart has received. Check the guest in the app first. On the **ID Cards** tab, look for the name printed on the card, not the guest who sent it. If the document is there, tap **Sync Now** and wait for the sync to finish.
   </Accordion>
 </AccordionGroup>
 

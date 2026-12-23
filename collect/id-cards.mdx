@@ -11,7 +11,7 @@ This is useful for destination weddings, banquet venues with security check-in r
 
 You send guests a WhatsApp message asking them to reply with a photo of their ID. The guest takes a photo of their Aadhaar card, passport, driver's licence, or any other valid government document and sends it in the chat. The upload is stored against their guest profile in Weddingkart, and AI reads the card for the holder's name, ID number, and date of birth.
 
-Your team can then export all collected IDs via Google Sheets and share the sheet with venue security or hotel reception staff.
+Your team can then download the list as an Excel file, or use the Google Sheet, and share it with venue security or hotel reception staff.
 
 ### What guests can send
 
@@ -34,7 +34,7 @@ The document types it recognises are: **Aadhaar card**, **PAN card**, **Passport
 Guests are never told that their ID is wrong, blurry, or missing a side. Any problems show up for your team in the app, not for the guest.
 
 <Tip>
-  To change the automatic reply, open **ID Cards** → **Customize ID Cards Automated Replies**. You can turn **Send an automated reply** on or off, and choose **Include a text message** and/or **Include an image**. You can use GUEST_NAME, BRIDE_NAME and GROOM_NAME in the message. If both text and image are off, you'll see "Both text and image are off — no reply will be sent."
+  To change the automatic reply, open **ID Cards** → the menu at the top right → **Automated replies**. You can turn **Send an automated reply** on or off, and choose **Include a text message** and/or **Include an image**. You can use GUEST_NAME, BRIDE_NAME and GROOM_NAME in the message. If both text and image are off, you'll see "Both text and image are off — no reply will be sent."
 </Tip>
 
 ## Request ID cards
@@ -61,27 +61,40 @@ Guests are never told that their ID is wrong, blurry, or missing a side. Any pro
 
 <Steps>
   <Step title="Open ID Cards Management">
-    On the **Wedding Homepage**, tap **ID Cards** in the progress overview. The screen shows whether collection is **Live**, how many guests you've asked, and the share of IDs received. Tap **Received** or **Pending** to see those guests, or **View All** under Recent ID Cards to search every upload by name, phone, or file ID.
+    On the **Wedding Homepage**, tap **ID Cards**. The top shows how many people have an ID card in, for example **26 of 81**, and the same for the bride side and the groom side.
   </Step>
-  <Step title="Export all IDs to Google Sheets">
-    Tap **Export ID Cards** to open **Export Guest Data**, then tap **Sync now** under Google Sheet to export all collected ID data to your linked Google Sheet. To copy the original ID files into a Google Drive folder, use the **Google Drive** section on the same screen.
+  <Step title="See who is missing">
+    The **Not sent** tab lists everyone whose ID card is missing and who to ask for it. Tap **Ask N guests for these IDs** to message them (see [Ask for the missing IDs](#ask-for-the-missing-ids)).
   </Step>
-  <Step title="Share with your venue team">
-    Share the Google Sheet with your venue security team or hotel reception. As more guests upload their IDs, the sheet updates automatically, so staff always see the latest submissions.
+  <Step title="Export the list">
+    Tap **Excel** to [download it](#download-the-id-cards-excel), or use the **ID Cards** tab of your [Google Sheet](/account/google-sheets-integration). The Google Sheet updates when you tap **Sync now** in **Export Guest Data**.
   </Step>
 </Steps>
 
+<Note>
+  This is the screen in the web app. The phone apps get it in their next update. Until then they show the earlier screen, with **Received**, **Pending** and **Bad** counts.
+</Note>
+
 ### Reading the ID Cards screen
 
-- **Live** appears once at least 20% of your guests have sent an ID. Before that it shows **Not Live**.
-- **To check** is the number of ID card questions waiting for you. Tap it to open the **Check ID cards** list (see [Answer the ID check questions](#answer-the-id-check-questions)).
-- **Received** counts ID files, not guests — a guest who sent a front and a back counts more than once.
-- **Pending** is the number of guests who got an ID request announcement but haven't sent any ID yet.
-- **Bad** lists IDs that may need a second look: the document type wasn't recognised, the ID number is missing, an Aadhaar number doesn't have all 12 digits, or the name looks cut short (only one word was read). If nothing is flagged you'll see "No bad ID cards" and "All received ID cards look valid."
+- **26 of 81 people have an ID card in** counts people, not files. A card counts for the person named on it, whoever sent it, so one relative can send the whole family's IDs. People named on a ticket count too, even if they aren't on your guest list. Guests who said no are left out, and so are planners on your team who are in no guest group.
+- **Bride side**, **Groom side** and **Side not known** come from your guest groups. Put guests in groups with "bride" or "groom" in the name to fill them in.
+- **Not sent** is everyone whose ID card is missing. Under each name you see who to ask: the person themselves, their family's main contact when they have no phone number, or the guest who sent their ticket. Tap a name to open the guest, or the chat icon to open the chat.
+- **Received** shows every ID card that came in. Its number counts people; the line above the list counts the cards. Filter by **Bride side**, **Groom side**, or **Combined by your team** once someone has combined a card by hand.
+- **To check** is the number of ID card questions waiting for you (see [Answer the ID check questions](#answer-the-id-check-questions)).
+- The search box at the top finds cards by name, phone, or file ID. It needs at least 2 characters. **View All** opens the full list, where you can filter by **Front**, **Back**, **Front + Back**, or **Combined by AI**, and switch to **Needs review**: cards where the type wasn't recognised, the ID number is missing or incomplete, or the name looks cut short.
 - In the ID list, the ID number is masked so only the last 4 characters show. If the name on the card is different from the guest who sent it, you'll see "Sent by" with the sender's name.
-- In **View All**, filter by **Front**, **Back**, **Front + Back**, or **Combined by AI**. Once someone on your team has combined a card by hand, a **Combined by your team** filter appears too. Search needs at least 2 characters.
+- The menu at the top right has **Automated replies** and **ID requirements**.
 
-The Google Sheet's **ID Cards** tab has one row per ID with: WhatsApp sender name, phone numbers, document link, file ID, ID card type, name as per ID card, ID card number, address as per ID card, gender, expiry date, upload time, and the guest's groups.
+### Download the ID cards Excel
+
+Tap **Excel** on the ID Cards screen. The file has one row for each person: who has sent, who has not, and who to ask.
+
+- **People who have not sent** is on. Turn it off to list only the cards you have.
+- **ID number, date of birth and address** is off. Leave it off if the file will be shared.
+- **Download the photos instead** opens **Export Guest Data**, where you can get the original files.
+
+Links to the ID photos in the file work for 7 days, for anyone who has the file. You need permission to download ID cards and to see guests' phone numbers.
 
 ### Front and back
 
@@ -175,7 +188,7 @@ Cards the AI paired on its own appear separately under **Paired by AI**. That li
 
 ## Check who has the right documents
 
-Tap **ID Requirements & Status** on the ID Cards screen to track not just *whether* guests sent an ID, but whether it's the *right* one. The screen has two tabs: **Status** and **Settings**.
+On the ID Cards screen, open the menu at the top right and tap **ID requirements** to track not just *whether* guests sent an ID, but whether it's the *right* one. The screen has two tabs: **Status** and **Settings**.
 
 - **Settings** — turn on **Enable ID requirements** and create requirement profiles, for example "Domestic" accepting Aadhaar or "Foreign" requiring a passport plus a visa. Mark one profile as the **Default**, or turn on **Accept any document** if any ID will do. Guests can still send any ID — nothing is auto-rejected.
 - **Status** — see each guest's status (**Complete**, **Partial**, **Wrong type**, **Missing**, **Needs review**) and filter by it. Tap **Request** to message all guests with a given status asking for the correct document. Guests you can't reach right now are skipped automatically.
@@ -227,21 +240,29 @@ If you see:
 - "WhatsApp is not configured for this wedding" — connect WhatsApp for the wedding first.
 - "Pick a status (e.g. Missing) before requesting in bulk." — choose a status in the filter.
 
-## Send reminders
+## Ask for the missing IDs
 
-The quickest way to remind everyone who hasn't sent an ID: send your ID collection announcement and, when you choose who receives it, pick the auto-created **ID Cards: Not Sent** group. You don't create or maintain this group yourself — it's always in the announcement group picker, next to **ID Cards: Sent** and the RSVP groups.
+On the ID Cards screen, tap **Ask N guests for these IDs**. Pick the message they should get, or **Choose another template**. **Send to** opens with the **ID Cards: Not Sent** group already included. Check the list, then send. Nothing goes out until you do.
 
-- **ID Cards: Not Sent** holds every guest who hasn't sent any ID yet, including guests you never asked. The moment a guest sends an ID, they leave the group automatically.
+You can also start from **Announcements** and pick the auto-created **ID Cards: Not Sent** group when you choose who receives the message. You don't create or maintain this group yourself.
+
+- **ID Cards: Not Sent** holds the guests to ask for the IDs that are still missing. Someone whose own ID is in can be in it, because a family member or a person on a ticket they sent is missing one.
+- It leaves out guests who said no. When an ID comes in, the group updates by itself.
 - **ID Cards: Sent** holds everyone who has sent at least one ID.
-- This is wider than **Pending** on the ID Cards screen, which only counts guests who were sent an ID request and haven't replied. If you only want to chase guests you've already asked, use Pending (below).
 
-To follow up only with guests you've already asked, tap **Pending** on the ID Cards screen to see who you've asked but haven't heard from, then send the ID collection announcement to just those guests. Check the list before you send, so guests who already sent an ID aren't disturbed. To ask for a *different* document, use **Request** under **ID Requirements & Status** instead. If a guest uploads the wrong document, they can send a replacement at any time and their profile will update. The earlier file stays on file too. When the new ID is the same document for the same person, it replaces the older copy in the status count.
+**Say whose ID is missing.** Tap the **IDs still needed** chip to add it to your message. Each guest sees what is missing for them, for example *your ID card* or *the ID cards of Zoya Ali and Imran Ali*. A guest with nothing missing isn't sent the message, and the credit comes back.
+
+**N people have no one to message.** You see this on **Preview Guest List** when someone's ID is missing but we don't know who to ask: they have no phone number and no family contact, or your own team sent their ticket. Tap it to see the names.
+
+**On a call.** An AI call to the **ID Cards: Not Sent** group is told whose IDs to ask that guest for. See [Call Guests](/guests/call-guests).
+
+To ask for a *different* document, use **Request** under **ID requirements** instead. If a guest uploads the wrong document, they can send a replacement at any time and their profile will update. The earlier file stays on file too. When the new ID is the same document for the same person, it replaces the older copy in the status count.
 
 ## Privacy and security
 
-- Every team member can open the ID Cards and ID Requirements & Status screens and view the ID files, including **View Only** members. View Only members can also copy the ID files to Google Drive from **Export ID Cards**; for them that screen shows only the **Google Drive** section. Only Admins and Members can request IDs, upload or fix an ID, change ID settings, or sync the Google Sheet. See [Team Collaboration](/account/team-collaboration).
+- Every team member can open the ID Cards and ID Requirements & Status screens and view the ID files, including **View Only** members. View Only members can also copy the ID files to Google Drive from **Export Guest Data**; for them that screen shows only the files section. Only Admins and Members can request IDs, upload or fix an ID, change ID settings, or sync the Google Sheet. See [Team Collaboration](/account/team-collaboration).
 - Guests never see other guests' IDs.
-- In the app's ID list the ID number is masked to the last 4 characters. The Google Sheet export has the **full** ID number and address, so share it only with people who need it.
+- In the app's ID list the ID number is masked to the last 4 characters. The Google Sheet leaves out the ID number, date of birth, age, gender, address and expiry date, unless someone turns on [Show ID details in the Google Sheet](/wedding-setup#show-id-details-in-the-google-sheet). Anyone with the sheet link can open the ID card photos linked in it, so share it only with people who need it.
 - To read the document, each ID is processed by AI.
 - There's no option in the app to delete a single ID card.
 
@@ -253,15 +274,15 @@ To follow up only with guests you've already asked, tap **Pending** on the ID Ca
 
 - Request ID cards at least 1–2 weeks before the wedding to avoid last-minute submissions.
 - Share the Google Sheet with your hotel reception or venue security team in advance, so they have time to process the IDs before check-in.
-- Regularly sync the Google Sheet to ensure it reflects the latest uploads.
+- Sync the Google Sheet before you share it, so it has the latest uploads.
 - Ask guests to send both sides one after the other, so they're combined automatically.
-- Check the **Bad** list before sharing the sheet with your venue.
+- Before you share the list with your venue, look at the **Needs a look** column in the Google Sheet or the Excel.
 
 ## Common questions
 
 <AccordionGroup>
   <Accordion title="How do I send an announcement only to guests who haven't sent their ID card?">
-    Pick the auto-created **ID Cards: Not Sent** group as the audience when you send the announcement. It always contains exactly the guests with no ID on file, and updates by itself as IDs come in. See [Send reminders](#send-reminders).
+    Pick the auto-created **ID Cards: Not Sent** group as the audience when you send the announcement. It always holds the guests to ask for the IDs that are still missing, and updates by itself as IDs come in. See [Ask for the missing IDs](#ask-for-the-missing-ids).
   </Accordion>
   <Accordion title="Can guests send a PDF instead of a photo?">
     Yes. Photos, images sent as documents, and PDFs all work. A multi-page PDF with several IDs is split into one ID card per document.
@@ -273,10 +294,10 @@ To follow up only with guests you've already asked, tap **Pending** on the ID Ca
     No. Guests get the same friendly confirmation either way. You'll see "Back not received" on the card and can ask them yourself.
   </Accordion>
   <Accordion title="The ID photo is blurry or the name looks wrong. What do I do?">
-    It may show under **Bad** if the name, number or type couldn't be read properly. Guests aren't told automatically. Message the guest in Two-Way Chat, or use **Request** from ID Requirements & Status, and ask for a clearer photo.
+    It may show under **Needs review**, or **Needs a look** in the Google Sheet, if the name, number or type couldn't be read properly. Guests aren't told automatically. Message the guest in Two-Way Chat, or use **Request** from ID Requirements & Status, and ask for a clearer photo.
   </Accordion>
   <Accordion title="One guest sent IDs for their whole family. Where do they go?">
-    All of them are saved under the guest who sent them. Where the name on a card is different from the sender, the list shows "Sent by" with the sender's name. For ID Requirements, they count toward the sender's status.
+    Each card counts for the person named on it, so that person is no longer asked. The files stay in the chat of the guest who sent them, and the list shows "Sent by" with the sender's name. For ID requirements, they still count toward the sender's status.
   </Accordion>
   <Accordion title="A guest sent someone else's ID by mistake. Can I remove it?">
     There's no delete option for a single ID card in the app. Ask the guest to send their own ID. It's added alongside the other file.
@@ -290,8 +311,11 @@ To follow up only with guests you've already asked, tap **Pending** on the ID Ca
   <Accordion title="Does uploading an ID for a guest send them a message?">
     No. Files you upload yourself are read the same way as WhatsApp uploads, but the guest gets no confirmation.
   </Accordion>
-  <Accordion title="Why does Received show more than the number of guests?">
-    Received counts ID files, not guests. A front and a back, or several family IDs from one guest, each count separately.
+  <Accordion title="Why are there more ID cards than people on the Received tab?">
+    The number on the tab counts people. The line above the list counts cards: a front and a back that aren't combined, or two different documents from one person, are separate cards. A card whose name we can't match to anyone isn't counted as a person yet.
+  </Accordion>
+  <Accordion title="A guest sent their ID but is still under Not sent. Why?">
+    We match a card by the name printed on it. If the name is very different from your guest list, or couldn't be read, we can't be sure it's theirs. In the Google Sheet, the **Guest on your list** column says **Maybe** and the guest's name when we think it could be them.
   </Accordion>
 </AccordionGroup>
 
