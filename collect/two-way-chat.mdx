@@ -29,11 +29,45 @@ If the bar at the top says **Reconnecting to chat**, the app has lost its live c
 
 ### Filter chips
 
-In the web app, four chips sit above the list: **All**, **Unread (n)**, **Needs attention (n)** and **No messages**. **All** lists only guests you have a conversation with. Tap **Unread** to see only conversations with messages you haven't read yet. **Needs attention** shows chats with messages the WhatsApp assistant flagged for you that nobody has resolved yet (see [Messages that need your attention](#messages-that-need-your-attention)) and guests WhatsApp is refusing your messages to (see [When a guest isn't receiving your messages](#when-a-guest-isnt-receiving-your-messages)). **No messages** lists guests you have no conversation with yet. If a filter has nothing to show, you see **You're all caught up** with *No unread chats. Switch to "All" to see every conversation.* (or *No guests currently need bot escalation.* on Needs attention).
+In the web app, four chips sit above the list: **All**, **Unread (n)**, **Needs you (n)** and **No messages**. **All** lists only guests you have a conversation with. Tap **Unread** to see only conversations with messages you haven't read yet. **Needs you** lists the guests a person has to do something for (see [The Needs you list](#the-needs-you-list)). **No messages** lists guests you have no conversation with yet. If a filter has nothing to show, you see **You're all caught up** with *No unread chats. Switch to "All" to see every conversation.*.
+
+### The Needs you list
+
+Tap **Needs you** to see every guest your team still has to act on, with the longest wait at the top. Urgent requests come first. Each row says what the guest wants, in one line:
+
+| The row says | What it means |
+|---|---|
+| *Wants a car at 4 AM tomorrow*, **Waiting 5 h** | The guest asked for something and nobody has replied yet. |
+| *RSVP: 1 → 6 people*, **Check · 1 h ago** | The assistant changed something. Check that it's right. |
+| *Asks how to reach the venue*, **Team replied 20 min ago** | Someone on your team replied, but nobody has marked it done. |
+
+- Tap the row to open the chat.
+- Tap **Done** when a request is handled, or **Looks right** when a change is correct. Tapped by mistake? Tap **Undo** at the bottom of the screen.
+- **Replying does not remove a guest from the list.** "Will check" isn't a booked car, so the row stays until someone taps **Done**.
+- If the guest writes again after your reply, the row goes back to **Waiting**.
+- **+1 more** means the same guest has more than one open request. **Done** closes all of them, but never one that arrived after the row was shown.
+
+You need permission to reply to chats to see the **Done** and **Looks right** buttons.
+
+<Note>
+Before December 2026 this list was called **Needs attention** and also included guests who weren't receiving your messages. Older versions of the mobile apps still show it that way until you update.
+</Note>
+
+### Guests who didn't get your messages
+
+When some guests aren't receiving your WhatsApp messages, a line under the chips says how many, for example *66 guests didn't get your messages*. Tap **See why** to open the full list, grouped by reason:
+
+- **May not be on WhatsApp**: try another number, or call. Tap **Change number**.
+- **Number looks wrong**: a digit is missing or extra. Tap **Fix number**.
+- **Asked not to be messaged**: Weddingkart won't message them again. Tap **Call**.
+- **Not delivered yet**: WhatsApp accepted the message but it hasn't reached the phone. The phone may be off.
+- **Couldn't be delivered**: another reason, shown under the guest's name.
+
+If you can't edit guests, you see **Call** instead of the number buttons. Guests leave the list by themselves once a message reaches them.
 
 ### When a guest isn't receiving your messages
 
-In the web app, if WhatsApp refused your latest message to a guest, the chat list marks them with a red error icon (hover to read *Needs attention — this guest isn't receiving your messages*), and they are counted under **Needs attention**. Inside their chat, a red banner reads *Guest name* **is not receiving your messages**, with *WhatsApp refused your last message to them.* (or *your last N messages*) and the short reason underneath.
+In the web app, if WhatsApp refused your latest message to a guest, the chat list marks them with a red error icon. Inside their chat, a red banner reads *Guest name* **is not receiving your messages**, with *WhatsApp refused your last message to them.* (or *your last N messages*) and the short reason underneath.
 
 Tap **How to fix** on the banner to see what happened and **What to do**. Depending on the reason, the banner also offers **Check number on WhatsApp**, **Talk to the Weddingkart team**, **Open Meta WhatsApp Manager**, and a link to Meta's guide for that error code. Tap **Hide** to fold it away.
 
@@ -41,7 +75,7 @@ Tap **How to fix** on the banner to see what happened and **What to do**. Depend
 
 When you send an announcement to more than 10 guests, or to everyone, each guest who received it gets a row in your chat list, with the announcement as the latest message, the same way a WhatsApp chat shows the last message you sent. Because of this, **All** gets longer after a large announcement, and chats you had earlier can move down the list.
 
-A chat that is waiting on you (an unread guest message, or a chat the WhatsApp assistant handed over) is never overwritten by the announcement: it keeps its own preview, time and badge. Newer announcement rows can still appear above it in **All**, so after a large announcement use the **Unread** and **Needs attention** chips to find the chats that need a reply.
+A chat that is waiting on you (an unread guest message, or a chat the WhatsApp assistant handed over) is never overwritten by the announcement: it keeps its own preview, time and badge. Newer announcement rows can still appear above it in **All**, so after a large announcement use the **Unread** and **Needs you** chips to find the chats that need a reply.
 
 ### Search the inbox
 
@@ -237,7 +271,7 @@ If many of your guests are also on another wedding, it may be the same event cre
 
 ## Automatic assistant replies
 
-On weddings where Weddingkart's WhatsApp assistant is turned on, it can answer common guest questions automatically. When it can't help, it flags the chat **Needs attention** (an amber label and left border in the inbox) and the team gets a push notification such as *"Priya needs a reply"* or *"Priya asked for a person"*, using the name you gave your assistant (Neeti by default).
+On weddings where Weddingkart's WhatsApp assistant is turned on, it can answer common guest questions automatically. When it can't help, it tells the guest *I've passed this to the family*, adds the chat to [Needs you](#the-needs-you-list), and the team gets a push notification such as *"Priya needs a reply"* or *"Priya asked for a person"*, using the name you gave your assistant (Neeti by default).
 
 Each assistant reply ends with a sign-off line, by default *"— Neeti, your AI wedding assistant"* (with your assistant's name). To change it, open the WhatsApp assistant screen and, under **Sign-off on replies**, tap **Change wording**. Type your own line (up to 60 characters, one line) and tap **Save**, or tap **Use default** to go back to the standard line. To remove it, turn the **Sign-off on replies** switch off: replies then go out with no sign-off. You can also ask Ask to do it, for example *"remove the bot's sign-off"*.
 
@@ -247,22 +281,22 @@ When the assistant hands a chat to your team, it steps back in that chat for 48 
 
 The flag is on the guest's message itself, not only on the chat. In the web app the guest's words stay in their normal bubble with a coloured outline, and a note for your team sits underneath with the reason (for example *Wants a ground-floor room for her parents; not in the wedding info.*). Notes read **Only your team sees this**. There are two kinds:
 
-- **Reply needed** (amber): the guest is waiting for a person. Use **Reply** to quote their message, or **Mark as resolved** once it is handled.
+- **Reply needed** (amber): the guest is waiting for a person. Use **Reply** to quote their message, or **Done** once it is handled.
 - **Please check** (blue): the assistant already answered and stays on, and someone on your team verifies what it did. Tap **Looks right**. When it changed an RSVP, the note shows the change and offers **Edit RSVP**.
 
 In the mobile apps a flagged message may show as an **orange bubble** headed **Needs attention** with **Mark as resolved**.
 
 **Replying does not clear a flag.** It stays until someone on your team marks it handled:
 
-- You can also long-press the message (or right-click it in the web app) and choose **Mark as resolved**.
+- You can also long-press the message (or right-click it in the web app) and choose **Done** (or **Looks right**).
 - Changed your mind? Tap **Undo** in the message that appears at the bottom of the screen.
 - Once resolved, the message shows a small **✓ Resolved by** *name* line, so the team can see who handled it.
 
-Above the typing box, a strip counts what is open (for example **1 reply needed · 1 to check**). Tap it to see them all in one list and resolve each one there. When two or more are open, the web app numbers each message and its row to match, lists them in chat order, and tapping a row takes you to the message. A chat flagged before messages could be marked one by one shows as a single item in this list.
+Above the typing box, a card shows each open item: what the guest wants and how long they have waited, with **Done**, or what the assistant changed (old answer, then new) with **Looks right** and **Fix**. **Fix** opens the guest's page. When several are open, the most urgent one shows first; tap **+4 more** to see the rest. The web app numbers each message and its card to match, and tapping a card takes you to the message.
 
-The chat leaves the **Needs attention** chip in the inbox once every flagged message in it is resolved. In the inbox, long-press a chat (or right-click it in the web app) and choose **Mark all as resolved** to resolve all of its flagged messages at once.
+The guest leaves **Needs you** once every flagged message is done. In the inbox, you can also long-press a chat (or right-click it in the web app) and choose **Mark all as resolved**. That also clears *isn't receiving your messages* for the guest.
 
-In the web app, if the assistant stepped back from the chat to get your help, resolving the last **Reply needed** message (or using **Mark all as resolved**) asks whether to turn it back on: **Turn Neeti on** (with your assistant's name) or **Keep off**. It doesn't ask when someone on your team paused the assistant or took over the chat. Turning it on does not answer messages that arrived while it was off.
+In the web app, if the assistant stepped back from the chat to get your help, finishing the last request (with **Done** or **Mark all as resolved**) asks whether to turn it back on: **Turn Neeti on** (with your assistant's name) or **Keep off**. It doesn't ask when someone on your team paused the assistant or took over the chat. Turning it on does not answer messages that arrived while it was off.
 
 You get a push notification when a chat first needs you, and again when the assistant flags something new after your team has replied in that chat. A new hand-over more than 30 minutes after the previous one also rings. Other flags on a chat that is already waiting on you don't ring again; they only add another flag in the chat.
 
