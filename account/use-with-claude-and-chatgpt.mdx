@@ -3,9 +3,9 @@ title: "Use Weddingkart in Claude and ChatGPT"
 description: Connect the Weddingkart connector to Claude or ChatGPT and ask questions about your weddings in plain English
 ---
 
-You can use Weddingkart from inside **Claude** and **ChatGPT**. You add the **Weddingkart connector** to your AI assistant once and sign in with your phone number and an OTP. After that, you can ask the assistant questions about your weddings in plain English, such as "Who hasn't RSVP'd for the sangeet?" or "How many guests land in Udaipur on the 12th?". The assistant reads the answer from your live Weddingkart data.
+You can use Weddingkart from inside **Claude** and **ChatGPT**. You add the **Weddingkart connector** to your AI assistant once and sign in to Weddingkart. After that, you can ask the assistant questions about your weddings in plain English, such as "Who hasn't RSVP'd for the sangeet?" or "How many guests land in Udaipur on the 12th?". The assistant reads the answer from your live Weddingkart data.
 
-The connector is an **MCP server**. MCP (Model Context Protocol) is the standard way AI assistants such as Claude and ChatGPT connect to outside apps. You don't need to know anything about MCP to use it: you paste one web address into your assistant's settings, sign in, and click **Allow**.
+The connector is an **MCP server**. MCP (Model Context Protocol) is the standard way AI assistants such as Claude and ChatGPT connect to outside apps. You don't need to know anything about MCP to use it.
 
 <Note>
 The connector is **read-only**. It can look things up in your weddings, but it can't send messages, change guests, change RSVPs, spend credits, or make payments. For all of those, use the Weddingkart app.
@@ -15,21 +15,22 @@ The connector is **read-only**. It can look things up in your weddings, but it c
 **Read-only access — you can only query your weddings, you cannot edit, hence it's safe.** No messages go to guests, nothing in your wedding changes, and no credits are spent.
 </Check>
 
-## The connector URL
+<Card title="Connect to Claude" icon="plug" href="https://claude.ai/directory/connectors/weddingkart" horizontal>
+  Opens Weddingkart in Claude. Click **Add**, sign in, click **Allow**. Works on the free plan too.
+</Card>
 
-Every setup below asks for the same address:
+You can also paste this in a Claude chat:
 
 ```
-https://mcp.weddingkart.co/mcp
+Connect Weddingkart if it isn't connected yet, then tell me what needs my attention in my weddings.
 ```
 
-<Warning>
-The `/mcp` at the end is required. If you enter `https://mcp.weddingkart.co` without `/mcp`, Claude shows **"Couldn't check the server"** or a **404** error. Copy the full address above.
-</Warning>
+For ChatGPT, follow [Set up in ChatGPT](#set-up-in-chatgpt).
 
 <Tip>
-In the Weddingkart web app, open the side menu on the home screen and tap **Use in Claude or ChatGPT**. That screen shows the connector URL with a copy button, short setup steps for Claude and ChatGPT, a **Stuck? Chat with us on WhatsApp** button, and a **Full guide** link back to this page.
+In the Weddingkart app, open the side menu on the home screen and tap **Use in Claude or ChatGPT**. That screen has the **Connect to Claude** button, the line to paste, the ChatGPT steps and a **Stuck? Chat with us on WhatsApp** button. Once you're connected, it shows ready questions you can ask with one tap.
 </Tip>
+
 
 ## What you can ask
 
@@ -84,34 +85,17 @@ The connector shows you exactly what the Weddingkart app would show you, and not
 ## Set up in Claude
 
 <Steps>
-  <Step title="Open Connectors">
-    In Claude, open **Customize → Connectors**. Click **+ Add**, then **Add custom connector**.
-    <Frame>
-      <img src="/images/ai-setup/claude-1-add.webp" alt="Claude Connectors page with the Add button highlighted" />
-    </Frame>
+  <Step title="Open Weddingkart in Claude">
+    Open [Weddingkart in Claude](https://claude.ai/directory/connectors/weddingkart) and click **Add** (or **Connect**). On a Team or Enterprise plan, an owner needs to add it first.
   </Step>
-  <Step title="Name it and paste the URL">
-    Enter the name **Weddingkart** and the URL `https://mcp.weddingkart.co/mcp`. Click **Continue**.
-    <Frame>
-      <img src="/images/ai-setup/claude-2-url.webp" alt="Add custom connector dialog with the name Weddingkart and the connector URL" />
-    </Frame>
-  </Step>
-  <Step title="Keep the detected settings">
-    Claude detects **Sign in now** and **Register automatically** by itself. Leave them as they are and click **Add**.
-    <Frame>
-      <img src="/images/ai-setup/claude-3-settings.webp" alt="Connector settings with Sign in now and Register automatically detected" />
-    </Frame>
-  </Step>
-  <Step title="Enter your mobile number">
-    The Weddingkart sign-in window opens (if it doesn't, click **Connect** next to Weddingkart). Enter the mobile number you use with Weddingkart. India (+91) is selected by default. For a number from another country, pick the country from the flag menu. Click **Send OTP**.
+  <Step title="Sign in to Weddingkart">
+    The Weddingkart sign-in window opens (if it doesn't, click **Connect** next to Weddingkart).
+
+    Already logged in to the Weddingkart web app in this browser? Click **Continue as** your name. You don't need an OTP.
+
+    Otherwise, enter the mobile number you use with Weddingkart. India (+91) is selected by default. For a number from another country, pick the country from the flag menu. Click **Send OTP**, then enter the OTP you get on WhatsApp or by SMS and click **Verify**.
     <Frame>
       <img src="/images/ai-setup/claude-4-phone.webp" alt="Weddingkart sign-in page asking for a mobile number" />
-    </Frame>
-  </Step>
-  <Step title="Enter the OTP">
-    The OTP is sent to you on WhatsApp or by SMS. Enter it and click **Verify**. Wrong number? Click **Change number**. No OTP? Click **Resend OTP**.
-    <Frame>
-      <img src="/images/ai-setup/claude-5-otp.webp" alt="Weddingkart OTP page with Change number and Resend OTP" />
     </Frame>
   </Step>
   <Step title="Review and allow">
@@ -140,6 +124,31 @@ The connector shows you exactly what the Weddingkart app would show you, and not
   </Step>
 </Steps>
 
+<Accordion title="Button doesn't work? Add it by hand instead of step 1">
+  <Steps>
+    <Step title="Open Connectors">
+      In Claude, open **Customize → Connectors**. Click **+ Add**, then **Add custom connector**.
+      <Frame>
+        <img src="/images/ai-setup/claude-1-add.webp" alt="Claude Connectors page with the Add button highlighted" />
+      </Frame>
+    </Step>
+    <Step title="Name it and paste the URL">
+      Enter the name **Weddingkart** and the URL `https://mcp.weddingkart.co/mcp`. Click **Continue**.
+      <Frame>
+        <img src="/images/ai-setup/claude-2-url.webp" alt="Add custom connector dialog with the name Weddingkart and the connector URL" />
+      </Frame>
+    </Step>
+    <Step title="Keep the detected settings">
+      Claude detects **Sign in now** and **Register automatically** by itself. Leave them as they are and click **Add**.
+      <Frame>
+        <img src="/images/ai-setup/claude-3-settings.webp" alt="Connector settings with Sign in now and Register automatically detected" />
+      </Frame>
+    </Step>
+  </Steps>
+
+  Then sign in and click **Allow**, as in the steps above.
+</Accordion>
+
 ### Set up in Claude Code (for developers)
 
 If you use Claude Code in a terminal, add the connector with one command:
@@ -149,6 +158,18 @@ claude mcp add --transport http weddingkart https://mcp.weddingkart.co/mcp
 ```
 
 Then run `/mcp` inside Claude Code, choose **weddingkart**, and pick **Authenticate**. Your browser opens the Weddingkart sign-in page. Sign in with your phone number and OTP, and click **Allow**.
+
+## The connector URL
+
+The **Connect to Claude** button doesn't need this. ChatGPT, Claude Code and other AI assistants ask for it:
+
+```
+https://mcp.weddingkart.co/mcp
+```
+
+<Warning>
+The `/mcp` at the end is required. If you enter `https://mcp.weddingkart.co` without `/mcp`, the assistant shows **"Couldn't check the server"** or a **404** error. Copy the full address above.
+</Warning>
 
 ## Set up in ChatGPT
 
@@ -212,6 +233,7 @@ We tested this on ChatGPT Plus. If you don't see **Create custom MCP server** un
 
 ## Sign-in tips
 
+- **Already logged in to the Weddingkart web app in this browser?** Click **Continue as** your name and skip the OTP. Not you? Click **Use another number**.
 - **Typed the wrong number?** Tap **Change number** on the OTP screen. Your number stays filled in so you can correct it.
 - **Didn't get the OTP?** Tap **Resend OTP**. Check both WhatsApp and SMS.
 - **Entered the wrong OTP?** Just type it again.
@@ -235,7 +257,8 @@ Once connected, ask in plain English. Name the wedding if you are on more than o
 
 ## Privacy and security
 
-- **Sign-in is secure.** The connector uses OAuth, the standard sign-in method for connecting apps, with your phone number and an OTP.
+- **Sign-in is secure.** The connector uses OAuth, the standard sign-in method for connecting apps. You sign in with your phone number and an OTP, or with the Weddingkart login already in that browser.
+- **You always click Allow yourself.** If someone sends you a link that opens this page and you didn't start it, click **Cancel**.
 - **Access expires.** Each access token lasts 1 hour and is refreshed automatically for up to 30 days. After that, you sign in again.
 - **You can revoke access** at any time — see [Disconnect](#disconnect).
 - **Every request is logged** by Weddingkart.
@@ -275,7 +298,10 @@ Once connected, ask in plain English. Name the wedding if you are on more than o
 
 <AccordionGroup>
   <Accordion title="Is it safe?">
-    Yes. You sign in with your own phone number and OTP through OAuth, and you approve access by clicking **Allow**. The connector is read-only, shows only the weddings you are on, and shows only what your role can see in the app. Access tokens expire and refresh automatically, every request is logged, and you can disconnect at any time. Guest phone numbers are shared with the assistant only when you ask for them.
+    Yes. You sign in with your own Weddingkart login through OAuth, and you approve access by clicking **Allow**. The connector is read-only, shows only the weddings you are on, and shows only what your role can see in the app. Access tokens expire and refresh automatically, every request is logged, and you can disconnect at any time. Guest phone numbers are shared with the assistant only when you ask for them.
+  </Accordion>
+  <Accordion title="Do I need a paid Claude plan?">
+    No. Weddingkart is in Claude's directory, and every Claude plan can add it, including Free. On a Team or Enterprise plan, an owner needs to add it first.
   </Accordion>
   <Accordion title="Does it cost extra?">
     The Weddingkart connector is included with Weddingkart. Your Claude or ChatGPT subscription is separate and is paid to Anthropic or OpenAI. For Weddingkart plans, see [weddingkart.co/pricing](https://weddingkart.co/pricing).
