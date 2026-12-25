@@ -16,7 +16,7 @@ You send guests a WhatsApp message asking them to reply with their travel ticket
 - Arrival time and date
 - Arrival airport or station
 
-Your logistics team can then plan pickups right in the app (see [Plan arrivals and pickups](#plan-arrivals-and-pickups)) or export all travel data to Google Sheets.
+Your logistics team can then see every arrival in the app (see [Plan arrivals and pickups](#plan-arrivals-and-pickups)) or export all travel data to Google Sheets.
 
 ### What guests can send
 
@@ -179,7 +179,7 @@ If you see *"Override failed: …"* or *"Couldn't send request: …"*, the actio
 
 ## Plan arrivals and pickups
 
-The **Travel & Arrivals** screen turns collected tickets into a pickup plan. First, finish the one-time setup: set the **City** your guests travel to and pick the **Arrival points** — the airports and stations near the venue. Weddingkart suggests nearby ones for you.
+The **Travel & Arrivals** screen puts every arrival and departure on one timeline, so you can plan pickups from it. First, finish the one-time setup: set the **City** your guests travel to and pick the **Arrival points** — the airports and stations near the venue. Weddingkart suggests nearby ones for you.
 
 ### Set up your city and arrival points
 
@@ -198,48 +198,23 @@ The **Travel & Arrivals** screen turns collected tickets into a pickup plan. Fir
   </Step>
 </Steps>
 
-A ticket counts as an arrival or departure for the wedding when it arrives at or leaves from one of your saved points. On the same screen you can add a **Hospitality desk phone** — the escalation contact when a driver run stays unconfirmed.
+A ticket counts as an arrival or departure for the wedding when it arrives at or leaves from one of your saved points.
 
-Then use:
-
-- **Timeline** — every arrival and departure in date order.
-- **Pickup Roster** — pick an arrival point, date, and pickup window, then tap **Build roster** to group guests into pickups and assign drivers. Share the roster with drivers over WhatsApp or as an Excel file.
-- **Driver Runs** — see which driver runs are still unconfirmed, call the driver in one tap, and mark runs confirmed.
+Then open the **Timeline** to see every arrival and departure in date order.
 
 If a guest shares travel details by phone instead of sending a ticket, open the **⋮** menu and choose **Add travel manually** to record the arrival yourself.
 
 <Note>
-  Timeline, Pickup Roster, and Driver Runs stay empty until you've set your city and arrival points.
+  The Timeline stays empty until you've set your city and arrival points.
 </Note>
 
 ### Timeline
 
 Switch between **Arrivals** and **Departures**. Days are labelled against the wedding — **D-2**, **Wedding Day**, **D+1**, and so on. Tap the edit icon to correct an entry's travel date (the time is optional), or open the ticket to check it. If you see *"No arrivals or departures yet"*, either no tickets have come in, or none arrive at or leave from your saved arrival points.
 
-### Pickup Roster
-
-1. Choose an **Arrival point** and a date.
-2. Set the **Pickup window** with the slider — 30 to 240 minutes, in 30-minute steps (120 minutes by default).
-3. Tap **Build roster**.
-
-Guests are grouped by arrival time: the earliest arrival starts a group, and everyone landing within the pickup window of that first arrival joins it. The next arrival after that starts a new group, so a group never spans more than one window — the right size for one vehicle run. Each group shows its time window, passengers (**pax**) and guest parties. Groups whose window has started with no driver are highlighted and moved to the top.
-
-- Tap **Unassigned · tap to assign a driver** and enter the **Driver name** (required), and optionally a **Driver phone** (for one-tap calling) and a **Vehicle label** (e.g. Innova-7). Tap **Assign**.
-- On an assigned group, use **Call**, **Reassign**, or **Complete**.
-- **Share to driver** opens your phone's share sheet with a text summary of the roster — pick WhatsApp to send it. **Excel** shares the roster as a spreadsheet file.
-- Tap **Manual entry** to add someone who didn't send a ticket.
-
-If you see *"No arrivals at [point] on [date] yet."*, no ticket lands there that day — try another date or point.
-
-### Driver Runs
-
-**Driver Runs** lists every run with status filters: **All**, **Assigned**, **Unassigned**, **Confirmed**, **En route**, **Completed**, **No show**, and **Cancelled**. The top line shows how many runs **still need confirmation**. Tap **Call** to phone the driver and **Confirm** once they've confirmed.
-
-If you entered a driver phone, Weddingkart also sends the driver WhatsApp reminders before the pickup window — starting about 12 hours ahead, repeating every 3 hours, at most 4 reminders. The driver can reply **yes** to confirm. If a run is still unconfirmed about 2 hours before pickup, or the driver isn't on WhatsApp, a WhatsApp alert goes to your **Hospitality desk phone** (or to the wedding's admins if none is set).
-
 ### Add travel manually
 
-Open the **⋮** menu and choose **Add travel manually**, or tap **Manual entry** on the Pickup Roster. Fill in:
+Open the **⋮** menu and choose **Add travel manually**. Fill in:
 
 - **Direction** — **Arrival** or **Drop**
 - **Guest** (required)
@@ -247,7 +222,7 @@ Open the **⋮** menu and choose **Add travel manually**, or tap **Manual entry*
 - Date & time (required)
 - **Mode** — **Flight**, **Train**, or **Road**, plus the flight, train, or vehicle number
 
-Tap **Save entry**. The guest then appears on the roster like anyone who sent a ticket.
+Tap **Save entry**. The guest then appears on the Timeline like anyone who sent a ticket.
 
 ### Upload tickets you received
 
@@ -278,7 +253,7 @@ To follow up only with guests you've already asked, tap **Pending** on the **Tra
 ## Best practices
 
 - Request tickets at least 2 weeks before the wedding to give yourself time to plan transportation.
-- Finish city and arrival-point setup early, so arrivals land on the Timeline and roster as tickets come in.
+- Finish city and arrival-point setup early, so arrivals land on the Timeline as tickets come in.
 - Check the **Bad** list every day or two while tickets are arriving.
 - After syncing, share the Google Sheet with your transportation partner so they can view guest arrivals and assign vehicles.
 
@@ -313,14 +288,11 @@ To follow up only with guests you've already asked, tap **Pending** on the **Tra
   <Accordion title="A guest sent a payment receipt instead of a ticket. What happens?">
     It isn't counted as a travel ticket and no travel details are created. Ask the guest for the actual ticket.
   </Accordion>
-  <Accordion title="Why is my Timeline or Pickup Roster empty?">
+  <Accordion title="Why is my Timeline empty?">
     Either your city and arrival points aren't set, or no tickets arrive at or leave from your saved points. Add the missing airport or station on the Arrival Points screen.
   </Accordion>
-  <Accordion title="How does the roster decide who rides together?">
-    Guests arriving at the same point on the same day, within your pickup window of the group's first arrival, are grouped together. A smaller window gives more, tighter groups; a larger one gives fewer.
-  </Accordion>
   <Accordion title="A guest told me their flight on the phone. How do I add it?">
-    Open the **⋮** menu and choose **Add travel manually**, or tap **Manual entry** on the Pickup Roster.
+    Open the **⋮** menu and choose **Add travel manually**.
   </Accordion>
 </AccordionGroup>
 
