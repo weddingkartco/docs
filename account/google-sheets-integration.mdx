@@ -35,14 +35,14 @@ The Master Sheet is split into these tabs:
 
 | Tab | What it contains |
 |---|---|
-| **Summary** | The first tab: the couple's names, the wedding ID and when the sheet was last updated. Then **People coming** and the guests who said yes, no, not sure or haven't replied, with one column for the wedding, or one per event when guests were asked about several. Below that: guests on the list, guests not asked yet, a [groom side and bride side table](#groom-side-and-bride-side), ID cards and travel tickets collected, and a guide to the other tabs. |
-| **RSVP and forms** | One row per guest, all RSVPs in one place: **Name** and phones, then each event's answer (RSVP, people and names), then the answers to your RSVP form questions, then the guest's overall RSVP, notes and guest groups. If guests were only asked about the wedding, there is one **Wedding** answer and no overall RSVP. An event gets columns only once guests were asked about it, or answered it. Each heading shows live totals, for example *Wedding · 210 people, 115 yes, 30 no, 45 no reply yet*. **No reply yet** means asked but not answered; **Not asked** means nobody has asked this guest. The first cell says when the sheet was last synced. Hover over the **Overall RSVP** heading to see how it is worked out, and over an event answer to see where it came from (RSVP form, WhatsApp button, chatbot, AI call or your team). Click a form's name to open it in the app. Details from your own uploaded guest list are on the **Guest Attributes** tab. |
+| **Summary** | The first tab: the couple's names, the wedding ID and when the sheet was last updated. Then **People coming** and the guests who said yes, no, not sure or haven't replied, with one column for the wedding, or one per event when guests were asked about several. Below that: guests on the list, guests not asked yet, a [groom side and bride side table](#groom-side-and-bride-side), ID cards and travel tickets collected, how many **Unrecognised files** are waiting in the app, and a guide to the other tabs. |
+| **RSVP and forms** | One row per guest, all RSVPs in one place: **Name** and phones, then each event's answer (RSVP, people and names), then the answers to your RSVP form questions, then the guest's overall RSVP, notes and guest groups. If guests were only asked about the wedding, there is one **Wedding** answer and no overall RSVP. An event gets columns only once guests were asked about it, or answered it. Each heading shows live totals, for example *Wedding · 210 people, 115 yes, 30 no, 45 no reply yet*. **No reply yet** means asked but not answered; **Not asked** means nobody has asked this guest. The first cell says if the sheet is up to date and when it was last synced. Guests whose answer changed in the last 48 hours are green. The **Sort** links in the second row change the order for you only: **Latest first**, **A to Z**, **No reply yet first** and **As added**. Hover over the **Overall RSVP** heading to see how it is worked out, and over an event answer to see where it came from (RSVP form, WhatsApp button, chatbot, AI call or your team). Click a form's name to open it in the app. Details from your own uploaded guest list are on the **Guest Attributes** tab. |
+| **Latest first** | A copy of **RSVP and forms** with the newest answers at the top, for phones, where the sort links don't work. |
 | **ID Cards** | One row per ID card, then one row for each person who still has to send one. See [ID Cards](#id-cards) below. |
-| **Travel Tickets** | One row per ticket: sender name and phones, a **Ticket Link**, **Mode** and **Mode Number**, **Person Name**, departure and arrival city, station or airport code, terminal, date, and time, plus **PNR**, **Coach**, **Seat / Berth**, **Class**, **Booking Status**, and **Requires Late Pickup**. Group columns are added at the end. |
-| **Other Files** | Any other files guests sent, with a **File Link** and when they were sent |
-| **Guest Attributes** | **Name** and phones, then one column for each custom guest attribute you use |
-| **Travel Desk** | One row per guest on your guest list, with their arrival and departure side by side: date, time, flight or train number, station or airport, people, PNR and driver. Also their ID cards, room, notes, a **Check** column for things to verify, and **Files not used**. |
-| **Persons (Beta)** | One row per person, not per guest: everyone named on a ticket, every guest with no ticket yet, people known only from an ID card a guest sent, and last the guests who said no. See [Persons (Beta)](#persons-beta) below. |
+| **Travel Tickets** | One row per traveller on each ticket, in date order. The first columns are the ones you need most: **Traveller**, **Arrival / Departure**, **Date**, **Flight / Train**, **Live status**, **From**, **Leaves**, **To**, **Reaches**, **PNR**, **Ticket** (opens the file), **Sent by**, **Phone** and **Check**. Seat, class, booking status and the other details are further right, then your guest groups. See [Travel Tickets](#travel-tickets) below. |
+| **Guest Attributes** | **Name** and phones, then one column for each custom guest attribute you use. This tab appears only when at least one guest has such a detail. |
+| **Logistics Sheet** | Pickups and drops in time order, under a heading for each day: one row per booking, with the time, **Live status**, **Pickup / Drop**, station or airport, flight or train number, how many people, their names, the guest to call, phone and PNR. **Check** says what to verify. Tickets not marked as pickup or drop are listed at the end. |
+| **Persons** | One row per person, not per guest: everyone named on a ticket, every guest with no ticket yet, people known only from an ID card a guest sent, and last the guests who said no. See [Persons](#persons) below. |
 
 ### ID Cards
 
@@ -60,26 +60,38 @@ The top of the **ID Cards** tab shows how many people have an ID, how many are s
 
 The **Summary** tab has a table called **Tickets and ID cards, person by person**. It shows the groom side next to the bride side: how many **People**, and how many of them shared an arrival ticket, a departure ticket and an ID card. For example, *15 (5%)* means 15 people, 5% of that side.
 
-- It counts the people on the **Persons (Beta)** tab. Someone whose name is written differently on two tickets counts once.
+- It counts the people on the **Persons** tab. Someone whose name is written differently on two tickets counts once.
 - Guests who said no and have no ticket are left out. Tickets and ID cards marked **Check** or **Maybe** don't count until they're clear.
 - **Side not known** and **Both sides** appear only when there is someone in them. If no side is known for anyone, the table has just a **Total** column.
 
 To tell Weddingkart who is on which side, put guests in groups with "bride" or "groom" in the name, for example "Bride side guest list".
 
-### Persons (Beta)
+### Travel Tickets
 
-The **Persons (Beta)** tab helps you see each person once, even when a relative or the planner sent their ticket or ID card. It's in Beta: the matching is automatic, so check the orange and red rows before you rely on them.
+- **Arrival / Departure** says **Arrival** (coming to the wedding, needs a pickup), **Departure** (going home, needs a drop), **Connecting** (another part of a trip that is already marked) or **Not marked** (we couldn't tell, so check the ticket).
+- **Leaves** and **Reaches** say when the other end is on another day, for example *07:35 next day*.
+- **Train times.** Many train tickets have no time on them. We fill it in from the railway timetable, and **Check** tells you when the timetable says the train reaches on a different day.
+- Rows from the same ticket sit together, with a line above each new ticket.
 
-- **Row 2 explains every column** in plain words. It stays at the top when you scroll, filter or sort.
-- **The first columns are the ones you need most:** **Person**, **Phone**, **Side**, **Ticket sent by**, **Arrival ticket**, **Departure ticket**, **ID card** and **Check**. Then come the arrival and departure details, the links to tickets and ID cards, and last the columns that explain the matching.
+### Live status
+
+The **Logistics Sheet** and **Travel Tickets** tabs show how a train is doing: on time, delayed, running, arrived or cancelled, with the new time. It starts 24 hours before departure; until then the cell says when it will start, for example *Shows from 22 Jan*. It is as fresh as the last sync, so sync again to update it. The column appears only when there is something to show.
+
+### Persons
+
+The **Persons** tab helps you see each person once, even when a relative or the planner sent their ticket or ID card. The matching is automatic, so check the orange rows before you rely on them.
+
+- **The blue line at the top** says how many people here aren't on your guest list. We found their names on tickets and ID cards your guests sent. Their name and phone cells are blue, and **Phone** says where we found them, for example *Not on guest list · from ticket*. If they should get your messages, add them to the guest list in the app.
+- **The grey row explains every column** in plain words. It stays at the top when you scroll, filter or sort.
+- **The first columns are the ones you need most:** **Person**, **Phone**, **Side**, **Sent by**, **Arrival ticket**, **Departure ticket**, **ID card** and **Check**. Then come the arrival and departure details, the links to tickets and ID cards, and last the columns that explain the matching.
 - **Arrival ticket** and **Departure ticket** say **Received** (green), **Missing** (red) or **Check** (yellow: there is a ticket, but it isn't marked as arrival or departure yet).
 - **Side** is **Bride**, **Groom** or **Both**. It comes from the person's groups. When those don't say, it comes from the guest who sent the document or the others on the same ticket, and **How matched** usually says so. It's blank when we can't tell.
-- **Who the person is.** **Guest (matched)**, **Phone** and **Groups** show the guest on your list this person is. They are filled only when exactly one guest fits. **How matched** says why, or which guests it could be. Small spelling differences, a middle name and train tickets that cut long names short are allowed for. A family member who isn't on your guest list has no phone here: call the guest in **Ticket sent by**.
-- **Only rows that need a look are coloured** from end to end. Orange: one family sent the person's ID card and another sent their ticket, so check whose party they're in. Red: someone known only from an ID card, on no ticket and not on your guest list. Every other row is white, and **How matched** says how it was matched. Hover over the **How matched** header to see the colours.
+- **Who the person is.** **Guest (matched)** and **Groups** show the guest on your list this person is. They are filled only when exactly one guest fits. **How matched** says why, or which guests it could be. Small spelling differences, a middle name and train tickets that cut long names short are allowed for. For someone who isn't on your guest list, call the guest in **Sent by**.
+- **Only rows that need a look are coloured** from end to end. Orange: one family sent the person's ID card and another sent their ticket, so check whose party they're in. Every other row is white, and **How matched** says how it was matched. Hover over the **How matched** header to see the colours.
 - **Your team isn't listed.** Event managers on your team, and Weddingkart staff, get no row of their own unless they're in a guest group or named on a ticket.
 - **Files that aren't ID cards** make no row once you mark them as not an ID card in the app.
 - **Planners and coordinators.** When one guest sends documents for many families (a planner, or one relative collecting everyone's papers), the ID cards they send don't decide whose party someone is in. The card still shows under **ID card** and **ID sent by**.
-- **Ticket sent by** and **Ticket sender phone** name the guest who sent the ticket. Call them about people who aren't on your guest list. **Ticket 1** and **Ticket 2** open the ticket files (**FL** flight, **TR** train, **BS** bus).
+- **Sent by** names the guest who sent the ticket, or the ID card if there is no ticket; **Ticket sender phone** is further right. Call them about people who aren't on your guest list. **Ticket 1** and **Ticket 2** open the ticket files (**FL** flight, **TR** train, **BS** bus).
 - **ID card** is **Yes**, **Maybe** (a card with a similar name, for example Vijay and Vijaya) or **No**. **ID sent by** names who sent it. **ID 1** to **ID 3** open the card files (**AD** Aadhaar, **PP** passport, **DL** driving licence, **PN** PAN, **VT** voter ID).
 - **ID card problem** tells you why a card may not be usable, for example **ID number not readable** or **type of ID not recognised**. It's blank when at least one of the person's cards is fine.
 - **Files not used** lists what a guest sent that no row uses: a ticket we couldn't read, a journey the team removed, an ID card back side with no front, or an upload we couldn't open.
@@ -229,6 +241,9 @@ Re-sync the sheet right before sharing with your catering or logistics team to m
   </Accordion>
   <Accordion title="Where did the RSVP Forms tab go?">
     It is now part of the **RSVP and forms** tab, which holds the RSVPs and the form answers together. Your sheet changes over the next time you sync it.
+  </Accordion>
+  <Accordion title="Where did the Travel Desk and Other Files tabs go?">
+    The **Logistics Sheet**, **Persons** and **Travel Tickets** tabs hold the same trips in an easier layout, so **Travel Desk** is gone. Other files are in the app under **Unrecognised files**; the **Summary** tab says how many there are and links to them. Your sheet changes over the next time you sync it.
   </Accordion>
   <Accordion title="Why are there separate columns for each group?">
     Each guest group gets its own column at the end of the **RSVP and forms**, **ID Cards** and **Travel Tickets** tabs, so you can filter the sheet to one group — for example, everyone in "Bride's family".
