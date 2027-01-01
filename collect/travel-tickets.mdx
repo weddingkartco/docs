@@ -108,6 +108,22 @@ On the web app, a ticket also has its own link ending in `/travel-tickets/` and 
 
 If a ticket was sent by mistake or plans changed, long-press it, pick a reason — **Test**, **Mistake**, **Plans changed**, or **Other** — add an optional note, and tap **Mark invalid**. Invalid tickets are hidden from the **View All** list and the arrival board. To bring one back, turn on the **Invalid** filter and long-press the ticket to restore it. In **View All** you can also select several tickets and disable them together.
 
+### Cancelled passengers
+
+When a train ticket shows a passenger as cancelled (printed as **CAN**), that passenger is left out of arrivals, the Google Sheet and the counts. The others on the ticket stay as they are. If the guest sent the ticket earlier, before cancelling, the older copy is updated too, unless your team has already checked it.
+
+Open the ticket's **Edit ticket** form to see who was left out, marked **Cancelled by the railway**. Tap **Undo** to bring a passenger back. The guest isn't messaged.
+
+### Two arrivals for one guest
+
+Guests who change their plans often send a new ticket, and the old one stays. When the same person has two arrivals at the same airport or station and both are still to come, **Travel & Arrivals** asks which one is right.
+
+- Tap the right arrival. The other ticket is hidden, not deleted, and **Undo** brings it back. Later, you can also bring it back from its **Edit ticket** form.
+- Tap the eye icon to see a ticket before you choose.
+- Tap **Keep both** if the guest really is making two trips. You won't be asked again unless a new ticket arrives.
+
+A family on the same tickets is asked about once. The same ticket sent twice, return journeys and connecting journeys are not asked about.
+
 ### Checked by team
 
 In **View All**, the **Checked by team** filter lists tickets your team has already dealt with, mainly tickets you fixed by hand and tickets the system doubted that you marked valid. It sits next to **All tickets**, **Needs review** and **Invalid**, and shows how many tickets are in it.
