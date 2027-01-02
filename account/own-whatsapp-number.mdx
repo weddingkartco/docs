@@ -141,7 +141,25 @@ The setup sheet shows only the step that applies to your number and checks again
 
 ### If your number gets disconnected
 
-If a number disconnects, its card shows **This number is disconnected**: *"Weddingkart can no longer send from this number. This usually happens if it was unlinked in the WhatsApp Business app, or the app went unused for about two weeks. Reconnect it to start sending again."*
+If a number disconnects, its card shows **This number is disconnected**, with what WhatsApp told us:
+
+- **When** it was disconnected, with the time.
+- **Who** did it: someone on your side, WhatsApp automatically, or Meta. WhatsApp doesn't tell us which person it was.
+- **Why**, in one sentence.
+- **What to do** next.
+
+The same details are on the event's sending-number screen, on **Message templates** and in **Issues**. If WhatsApp gave no reason, the card says only when it happened.
+
+| Why | What to do |
+|---|---|
+| It was disconnected in the WhatsApp Business app or in Meta, or the WhatsApp account on the phone was deleted | If nobody meant to do it, reconnect the number. |
+| The WhatsApp Business app was not opened for about 14 days | Open the app on the phone, then reconnect. |
+| The number was registered on regular WhatsApp | Move it back to the WhatsApp Business app, then reconnect. |
+| WhatsApp was set up again with this number, for example on a new phone | WhatsApp usually reconnects it by itself within a few minutes. If not, reconnect it. |
+| WhatsApp ended the connection | Open WhatsApp Business on the phone. If it says the account is blocked, ask for a review there first. If not, reconnect. |
+| Meta disabled the account for breaking its rules | Tap **Ask Meta for a review**. Reconnecting won't work until Meta turns the account back on. |
+
+Once the number is connected again, its **Number details** screen keeps showing when and why it was last disconnected for 30 days.
 
 The number's owner, or anyone who has accepted access to it, can reconnect it by tapping **Reconnect this number** and going through WhatsApp's signup again. If it uses the WhatsApp Business app, the person with that phone only has to scan the QR code. People whose invitation is still pending see *"Ask the number's owner to reconnect it."* Events on that number cannot send until it is reconnected — and because an event's number can't be changed, reconnecting is the only fix.
 
@@ -163,6 +181,20 @@ Don't register this number on the regular WhatsApp app. It disconnects Weddingka
 <Tip>
 If you chose Coexistence, open the WhatsApp Business app on that phone regularly. WhatsApp drops the connection after roughly two weeks without the app being opened — a spare SIM in a drawer will quietly disconnect.
 </Tip>
+
+### If Meta flags, limits or disables your account
+
+Meta can act on a WhatsApp account that breaks its rules. When it does, you see it on **Number details**, on the event's sending-number screen and in **Issues**, with an **Ask Meta for a review** button:
+
+| What you see | What it means |
+|---|---|
+| **Meta flagged this account for…** | A warning that names the rule. Messages still send. It stops showing after 30 days. |
+| **Meta has blocked messages from this number** | Messages to guests won't go out until the date shown. |
+| **Meta has limited this WhatsApp account** | Something else is switched off for a while, such as adding numbers or making calls. |
+| **Meta plans to disable this WhatsApp account** | Messages still send until the date shown. Ask for a review right away. |
+| **This number is disconnected**, Who: **Meta** | Meta disabled the account. When Meta turns it back on, Weddingkart reconnects the number by itself. |
+
+Only Meta can lift these. It usually answers a review request in one or two days.
 
 ## Branding your number
 
